@@ -3,6 +3,10 @@
 * [Yolo-v1] J. Redmon, et al., "[You Only Look Once: Unified, Real-Time Object Detection](https://arxiv.org/abs/1506.02640)", CVPR 2016
 * [Yolo-v2] J. Redmon and Ali Farhadi, "[YOLO9000: Better, Faster, Stronger](https://arxiv.org/abs/1612.08242)", CVPR 2017
 * [Yolo-v3] J. Redmon and Ali Farhadi, "[YOLOv3: An Incremental Improvement](https://pjreddie.com/media/files/papers/YOLOv3.pdf)", Tech Report, 2018
+* C. Bourez, 
+[Bounding box object detectors: understanding YOLO, You Look Only Once]
+(http://christopher5106.github.io/object/detectors/2017/08/10/bounding-box-object-detectors-understanding-yolo.html)
+
 
 ### 2D object detection benchmark
 * J. Huang, et al., "[Speed/accuracy trade-offs for modern convolutional object detectors](https://arxiv.org/pdf/1611.10012.pdf)", CVPR 2017
