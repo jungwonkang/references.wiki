@@ -13,6 +13,7 @@
 ### Etc
 * Z. Zhu, et al, "[Traffic-Sign Detection and Classification in the Wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)", CVPR 2016
  
+* Y. Chen, "[Domain Adaptive Faster R-CNN for Object Detection in the Wild](https://arxiv.org/abs/1803.03243)", CVPR 2018
 
 
 ### Monocular 3D object detection
