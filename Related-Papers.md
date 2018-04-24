@@ -9,7 +9,7 @@
 ### 2D object detection benchmark
 * J. Huang, et al., "[Speed/accuracy trade-offs for modern convolutional object detectors](https://arxiv.org/pdf/1611.10012.pdf)", CVPR 2017
 
-### etc
+### Etc
 * Z. Zhu, et al, "[Traffic-Sign Detection and Classification in the Wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)," CVPR 2016
  
 
