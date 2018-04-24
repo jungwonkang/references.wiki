@@ -9,6 +9,10 @@
 ### 2D object detection benchmark
 * J. Huang, et al., "[Speed/accuracy trade-offs for modern convolutional object detectors](https://arxiv.org/pdf/1611.10012.pdf)", CVPR 2017
 
+### etc
+* Z. Zhu, et al, "[Traffic-Sign Detection and Classification in the Wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)," CVPR 2016
+ 
+
 
 ### Monocular 3D object detection
 * **Mono3D**: X. Chen, et al., "[Monocular 3D Object Detection for Autonomous Driving](https://www.cs.toronto.edu/~urtasun/publications/chen_etal_cvpr16.pdf)", CVPR 2016.
