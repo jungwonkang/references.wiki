@@ -22,3 +22,6 @@
 * [A Graph-CNN for 3D point cloud classification](http://mirlab.org/conference_papers/International_Conference/ICASSP%202018/pdfs/0006279.pdf)
   - https://github.com/maggie0106/Graph-CNN-in-3D-Point-Cloud-Classification
 
+* Non deep method: [Urban 3D segmentation and modelling from street view images
+and LiDAR point clouds](https://tutcris.tut.fi/portal/files/11140739/Urban_3D_segmentation_and_modelling_from_street_view_images_and_LiDAR_point_clouds.pdf)
+
