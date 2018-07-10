@@ -27,3 +27,5 @@ and LiDAR point clouds](https://tutcris.tut.fi/portal/files/11140739/Urban_3D_se
 
 * Non deep method: [Classification of aerial photogrammetric 3D point clouds](https://arxiv.org/pdf/1705.08374.pdf)
 
+* Non deep method: [3-D Scene Analysis via Sequenced Predictions over Points and Regions](https://www.ri.cmu.edu/pub_files/2011/5/xiong_icra_11.pdf)
+
