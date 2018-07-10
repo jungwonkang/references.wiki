@@ -18,3 +18,7 @@
   - http://stanford.edu/~rqi/pointnet2/
 
 * Article: [3D Point Cloud Classification using Deep Learning – Recent Works](http://www.itzikbs.com/3d-point-cloud-classification-using-deep-learning)
+
+* [A Graph-CNN for 3D point cloud classification](http://mirlab.org/conference_papers/International_Conference/ICASSP%202018/pdfs/0006279.pdf)
+  - https://github.com/maggie0106/Graph-CNN-in-3D-Point-Cloud-Classification
+
