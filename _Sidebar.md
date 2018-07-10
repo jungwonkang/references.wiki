@@ -1,4 +1,4 @@
-[[Related Papers]]
+[[Object Detection]]
 
 [[Domain Adaptation]]
 
