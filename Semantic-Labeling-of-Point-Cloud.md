@@ -25,3 +25,5 @@
 * Non deep method: [Urban 3D segmentation and modelling from street view images
 and LiDAR point clouds](https://tutcris.tut.fi/portal/files/11140739/Urban_3D_segmentation_and_modelling_from_street_view_images_and_LiDAR_point_clouds.pdf)
 
+* Non deep method: [Classification of aerial photogrammetric 3D point clouds](https://arxiv.org/pdf/1705.08374.pdf)
+
