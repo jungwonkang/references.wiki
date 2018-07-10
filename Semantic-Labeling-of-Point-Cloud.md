@@ -11,3 +11,8 @@
 ### Works
 * [PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation](https://arxiv.org/abs/1612.00593), CVPR 2017
   - https://github.com/charlesq34/pointnet
+  - http://stanford.edu/~rqi/pointnet/
+
+* [PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space](https://arxiv.org/abs/1706.02413), NIPS 2017
+  - https://github.com/charlesq34/pointnet2
+  - http://stanford.edu/~rqi/pointnet2/
