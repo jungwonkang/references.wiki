@@ -16,3 +16,5 @@
 * [PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space](https://arxiv.org/abs/1706.02413), NIPS 2017
   - https://github.com/charlesq34/pointnet2
   - http://stanford.edu/~rqi/pointnet2/
+
+* Article: [3D Point Cloud Classification using Deep Learning – Recent Works](http://www.itzikbs.com/3d-point-cloud-classification-using-deep-learning)
