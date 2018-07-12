@@ -1,7 +1,15 @@
+[[General]]
+
 [[Object Detection]]
+
+[[Segmentation]]
 
 [[Domain Adaptation]]
 
-[[Semantic Labeling of Point Cloud]]
+[[RNN]]
+
+[[GAN]]
+
+[[Reinforcement Learning]]
 
 [[Links]]
