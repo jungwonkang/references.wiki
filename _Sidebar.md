@@ -11,5 +11,3 @@
 [[GAN]]
 
 [[Reinforcement Learning]]
-
-[[Links]]
