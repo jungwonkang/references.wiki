@@ -79,9 +79,9 @@
 * **[3D LIDAR Mapping (CSIRO)](https://research.csiro.au/robotics/tag/3d-lidar-mapping/)**
 
 * **[Mapping on Demand: Local Perception and 3D Navigation] (Univ of Bonn)](https://www.ais.uni-bonn.de/MoD/)**
-<br/>
 
 * **[Short-term UAV path-planning with monocular-inertial SLAM in the loop](https://youtu.be/Izn_vVb_M-E)**, ICRA 2017
+<br/>
 
 
 ## Article
