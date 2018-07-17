@@ -29,9 +29,9 @@
 
 ### Etc
 * **[Traffic-sign detection and classification in the wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)**, Z. Zhu, et al, CVPR 2016
+<br/>
 
-
-## Point Cloud
+## Point Cloud Classification
 * **[Semantic3D.net: A new large-scale point cloud classification benchmark](https://arxiv.org/abs/1704.03847)**, T. Hackel, 2017
   - **[Large-Scale Point Cloud Classification Benchmark](http://www.semantic3d.net/)**
   - https://github.com/nsavinov/semantic3dnet
@@ -51,7 +51,11 @@
   - https://github.com/charlesq34/pointnet2
   - http://stanford.edu/~rqi/pointnet2/
 
+* **[Dynamic Graph CNN for Learning on Point Clouds](https://arxiv.org/abs/1801.07829)**, Y. Wang et al., 2018
 
+* **[A Graph-CNN for 3D point cloud classification](http://mirlab.org/conference_papers/International_Conference/ICASSP%202018/pdfs/0006279.pdf)**, Y. Zhang et al., ICASSP, 2018
+  - https://github.com/maggie0106/Graph-CNN-in-3D-Point-Cloud-Classification
+<br/>
 
 
 ## Segmentation
@@ -59,7 +63,7 @@
 
 ## Domain Adaptation
 
-* **[Domain Adaptive Faster R-CNN for Object Detection in the Wild](https://arxiv.org/abs/1803.03243)**, Y. Chen, et al, CVPR 2018
+* **[Domain Adaptive Faster R-CNN for Object Detection in the Wild](https://arxiv.org/abs/1803.03243)**, Y. Chen, et al., CVPR 2018
 
 
 ## RNN
