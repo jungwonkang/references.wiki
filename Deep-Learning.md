@@ -57,7 +57,7 @@
 
 
 ## Point Cloud Classification
-* **[Semantic3D.net: A new large-scale point cloud classification benchmark](https://arxiv.org/abs/1704.03847)**, T. Hackel, 2017
+* **[Semantic3D.net: A new large-scale point cloud classification benchmark](https://arxiv.org/abs/1704.03847)**, T. Hackel et al., 2017
   - **[Large-Scale Point Cloud Classification Benchmark](http://www.semantic3d.net/)**
   - https://github.com/nsavinov/semantic3dnet
 
