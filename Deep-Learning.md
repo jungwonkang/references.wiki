@@ -78,7 +78,7 @@
 
 * **[Dynamic graph CNN for learning on point clouds](https://arxiv.org/abs/1801.07829)**, Y. Wang et al., 2018
 
-* **[A Graph-CNN for 3D point cloud classification](http://mirlab.org/conference_papers/International_Conference/ICASSP%202018/pdfs/0006279.pdf)**, Y. Zhang et al., ICASSP, 2018
+* **[A graph-CNN for 3D point cloud classification](http://mirlab.org/conference_papers/International_Conference/ICASSP%202018/pdfs/0006279.pdf)**, Y. Zhang et al., ICASSP, 2018
   - https://github.com/maggie0106/Graph-CNN-in-3D-Point-Cloud-Classification
 <br/>
 
