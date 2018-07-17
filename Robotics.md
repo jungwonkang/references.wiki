@@ -7,6 +7,14 @@
 * **Comparison of SLAM algorithms with range only sensors**
   - EKF vs Smoothing
 
+* **Self-calibrating multi-sensor fusion with probabilistic measurement validation for seamless sensor switching on a UAV**, K. Hausman et al., ICRA 2016
+
+* **Ultra-wideband-based localization for quadcopter navigation**, K. Guo et al., 2016
+
+* **Ultra-wideband aided fast localization and mapping system**, C. Wang et al., IROS 2017
+
+* **Multi-modal mapping and localization of unmanned aerial robots based on UWB and RGB-D sensing**, F. J. Perez-Grau et al., IROS 2017
+
 * **Graph optimization approach to localization with IMU and ultra-wideband measurements**
 
 <br/>
