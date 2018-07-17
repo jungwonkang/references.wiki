@@ -56,10 +56,10 @@
   - https://github.com/uzh-rpg/rpg_open_remode
   - **REMODE: probabilistic, monocular dense reconstruction in real time**, M. Pizzoli, ICRA 2014.
   - **Autonomous, vision-based flight and live dense 3D mapping with a quadrotor micro aerial vehicle**, M. Faessler, JFR 2015.
+<br/>
 
 ## Building UAV
 * **[Recent developments in aerial robotics: A survey and prototypes overview](https://arxiv.org/pdf/1711.10085.pdf)**, C. F. Liew et al., 2017
-<br/>
 
 * **Build your own quadrotor**, H Lim et al., 2012
 
