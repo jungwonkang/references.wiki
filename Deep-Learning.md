@@ -35,7 +35,7 @@
 
 ### Monocular 3D object detection
 * **Mono3D**: **[Monocular 3D object detection for autonomous driving](https://www.cs.toronto.edu/~urtasun/publications/chen_etal_cvpr16.pdf)**, X. Chen et al., CVPR 2016
-* **Deep MANTA**: **[Deep MANTA: A coarse-to-fine many-task network for joint 2d and 3d vehicle analysis from monocular image](https://arxiv.org/abs/1703.07570)**, F. Chabot et al., CVPR 2017
+* **[Deep MANTA: A coarse-to-fine many-task network for joint 2d and 3d vehicle analysis from monocular image](https://arxiv.org/abs/1703.07570)**, F. Chabot et al., CVPR 2017
 * **Deep3DBox**: **[3d bounding box estimation using deep learning and geometry](https://arxiv.org/abs/1612.00496)**, A. Mousavian et al., CVPR 2017
   - https://github.com/smallcorgi/3D-Deepbox
 * **3DVP**: **[Data-driven 3d voxel patterns for object category recognition](http://cvgl.stanford.edu/papers/xiang_cvpr15_3dvp.pdf)**, Y. Xiang et al., CVPR 2015
