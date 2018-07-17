@@ -8,7 +8,7 @@
 * **Comparison of SLAM algorithms with range only sensors**
   - EKF vs Smoothing
 
-* Graph optimization approach to localization with IMU and ultra-wideband measurements
+* **Graph optimization approach to localization with IMU and ultra-wideband measurements**
 
 <br/>
 
@@ -23,7 +23,6 @@
 
 * **Concurrent filtering and smoothing: a parallel architecture for real-time navigation and full smoothing**
 
-
 ### Filtering and smoothing
 * **Real-time monocular SLAM: why filter?**
 
@@ -33,7 +32,6 @@
 
 ### IMU
 * **IMU preintegration on manifold for efficient visual-inertial maximum-a-posteriori estimation**
-
 
 ### Visual-inertial
 * **VINS-Mono: a robust and versatile monocular visual-inertial state estimator**
@@ -46,10 +44,53 @@
 * **[Build your own visual-inertial odometry aided cost-effective and open-source autonomous drone](https://arxiv.org/pdf/1708.06652.pdf)**, I. Sa et al., 2017
   - https://github.com/ethz-asl/mav_dji_ros_interface
 
-* ccc
+
+## Navigation
+* **Mapping, planning and exploration with pose SLAM**, R. Valencia, 2017
+
+* **An architecture for robust UAV navigation in GPS-denied areas**
+
+* **Autonomous, flying 3D scanner**
+  - http://rpg.ifi.uzh.ch/
+  - https://youtu.be/7-kPiWaFYAc
+  - https://github.com/uzh-rpg/rpg_open_remode
+  - **REMODE: probabilistic, monocular dense reconstruction in real time**, M. Pizzoli, ICRA 2014.
+  - **Autonomous, vision-based flight and live dense 3D mapping with a quadrotor micro aerial vehicle**, M. Faessler, JFR 2015.
+
+## Building UAV
+* **[Recent developments in aerial robotics: A survey and prototypes overview](https://arxiv.org/pdf/1711.10085.pdf)**, C. F. Liew et al., 2017
+<br/>
+
+* **Build your own quadrotor**, H Lim et al., 2012
+
+* **[DIY Drone: how to build a quadcopter](https://maker.pro/custom/projects/diy-quadcopter-tutorial)**
+<br/>
 
 
+## Etc
+* **Quadrotors and accelerometers: state estimation with an improved dynamic model**
+<br/>
 
+## Article
+* **[Open source Visual SLAM evaluation](https://nicolovaligi.com/open-source-visual-slam-evaluation.html)**
+
+* **[How can deep learning help robotics and SLAM](https://nicolovaligi.com/deep-learning-robotics-slam.html)**
+
+* **[Adding an accelerometer](https://nicolovaligi.com/robotics-for-developers/adding-accelerometer.html)**
+
+* **[A guide to using IMU (accelerometer and gyroscope devices) in embedded applications](http://www.starlino.com/imu_guide.html)**
+<br/>
 
 ## Keywords
-* IMU preintegration
+* **IMU preintegration**
+* **[Lie groups, Lie algebra, Lie vector](https://blog.naver.com/jkcha76/221297082940)**
+* **[SO(3), SE(3)](http://jinyongjeong.github.io/2016/06/07/se3_so3_transformation/)**
+* **Quaternion**
+  - **[Understanding quaternions](http://www.chrobotics.com/library/understanding-quaternions)**
+  - **[Rotating objects using quaternions](https://www.gamasutra.com/view/feature/131686/rotating_objects_using_quaternions.php)**
+  - **[Tutorial: rotations](http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-17-quaternions/)**
+  - **A tutorial on Euler angles and quaternions**
+* **Continuous-time SLAM**
+* **NED (North-East Down), ENU (East-North Up)**
+* **FRD (Front Right Down), FLU (Front Left Up)**
+
