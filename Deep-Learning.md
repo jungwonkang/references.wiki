@@ -85,7 +85,7 @@
 
 ## Domain Adaptation
 * **[Unsupervised domain adaptation by backpropagation](https://arxiv.org/pdf/1409.7495.pdf)**, Y. Ganin et al., 2015
-  - **H-divergence theory**: [A theory of learning from different domains](http://www.alexkulesza.com/pubs/adapt_mlj10.pdf)
+  - **H-divergence theory**: **[A theory of learning from different domains](http://www.alexkulesza.com/pubs/adapt_mlj10.pdf)**
 
 * **[Domain-Adversarial Training of Neural Network](http://jmlr.org/papers/volume17/15-239/15-239.pdf)**, Y. Ganin et al., 2016
     - **[Domain-Adversarial Neural Network in Tensorflow](https://github.com/pumpikano/tf-dann)**
