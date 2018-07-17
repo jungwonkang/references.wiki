@@ -52,7 +52,7 @@
 
 
 ## Segmentation
-* **[A Review on Deep Learning Techniques Applied to Semantic Segmentation](https://arxiv.org/pdf/1704.06857.pdf)**, A. Garcia-Garcia et al., 2017
+* **[A review on deep learning techniques applied to semantic segmentation](https://arxiv.org/pdf/1704.06857.pdf)**, A. Garcia-Garcia et al., 2017
 <br/>
 
 
@@ -68,15 +68,15 @@
 * **[SnapNet: Unstructured point cloud semantic labeling using deep segmentation networks](https://blesaux.github.io/files/2017-11-10-aboulch-snapnet-CAG17.pdf)**, A. Boulch et al., Computer and Graphics 2017
   - https://github.com/aboulch/snapnet
 
-* **[PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation](https://arxiv.org/abs/1612.00593)**, C. R. Qi et al., CVPR 2017
+* **[PointNet: Deep learning on point sets for 3D classification and segmentation](https://arxiv.org/abs/1612.00593)**, C. R. Qi et al., CVPR 2017
   - https://github.com/charlesq34/pointnet
   - http://stanford.edu/~rqi/pointnet/
 
-* **[PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space](https://arxiv.org/abs/1706.02413)**, C. R. Qi et al., NIPS 2017
+* **[PointNet++: Deep hierarchical feature learning on point sets in a metric space](https://arxiv.org/abs/1706.02413)**, C. R. Qi et al., NIPS 2017
   - https://github.com/charlesq34/pointnet2
   - http://stanford.edu/~rqi/pointnet2/
 
-* **[Dynamic Graph CNN for Learning on Point Clouds](https://arxiv.org/abs/1801.07829)**, Y. Wang et al., 2018
+* **[Dynamic graph CNN for learning on point clouds](https://arxiv.org/abs/1801.07829)**, Y. Wang et al., 2018
 
 * **[A Graph-CNN for 3D point cloud classification](http://mirlab.org/conference_papers/International_Conference/ICASSP%202018/pdfs/0006279.pdf)**, Y. Zhang et al., ICASSP, 2018
   - https://github.com/maggie0106/Graph-CNN-in-3D-Point-Cloud-Classification
@@ -87,10 +87,10 @@
 * **[Unsupervised domain adaptation by backpropagation](https://arxiv.org/pdf/1409.7495.pdf)**, Y. Ganin et al., 2015
   - **H-divergence theory**: **[A theory of learning from different domains](http://www.alexkulesza.com/pubs/adapt_mlj10.pdf)**
 
-* **[Domain-Adversarial Training of Neural Network](http://jmlr.org/papers/volume17/15-239/15-239.pdf)**, Y. Ganin et al., 2016
-    - **[Domain-Adversarial Neural Network in Tensorflow](https://github.com/pumpikano/tf-dann)**
+* **[Domain-adversarial training of neural network](http://jmlr.org/papers/volume17/15-239/15-239.pdf)**, Y. Ganin et al., 2016
+    - **[Domain-adversarial neural network in tensorflow](https://github.com/pumpikano/tf-dann)**
 
-* **[Domain Adaptive Faster R-CNN for Object Detection in the Wild](https://arxiv.org/abs/1803.03243)**, Y. Chen et al., CVPR 2018
+* **[Domain adaptive faster R-CNN for object detection in the wild](https://arxiv.org/abs/1803.03243)**, Y. Chen et al., CVPR 2018
 <br/>
 
 
