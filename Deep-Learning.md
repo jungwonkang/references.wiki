@@ -1,5 +1,6 @@
 ## General
-* **[Deep learning](http://www.deeplearningbook.org/)**, Ian Goodfellow et al., 2016
+* **Deep learning**, Ian Goodfellow et al., 2016
+  - Original (provides no PDF): http://www.deeplearningbook.org/
   - PDF version: https://github.com/janishar/mit-deep-learning-book-pdf
 
 * **Deep learning for visual understanding** (in IEEE Signal Processing Magazine, 34(6) 2017, 35(1) 2018)
