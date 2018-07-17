@@ -61,7 +61,7 @@
   - **[Large-Scale Point Cloud Classification Benchmark](http://www.semantic3d.net/)**
   - https://github.com/nsavinov/semantic3dnet
 
-* **[Large-scale Point cloud segmentation with superpoint graphs](https://arxiv.org/abs/1711.09869)**, L. Landrieu et al., CVPR 2018
+* **[Large-scale point cloud segmentation with superpoint graphs](https://arxiv.org/abs/1711.09869)**, L. Landrieu et al., CVPR 2018
   - https://github.com/loicland/superpoint_graph
   - https://youtu.be/Ijr3kGSU_tU
 
