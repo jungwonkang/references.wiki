@@ -58,6 +58,16 @@
   - https://github.com/ethz-asl/mav_dji_ros_interface
 <br/>
 
+### LiDAR SLAM
+* **Real-time loop closure in 2D LIDAR SLAM**
+  - Cartographer: https://github.com/googlecartographer
+  - **Improving google's cartographer 3D mapping by continuous-time SLAM**
+  - **Continuous-time SLAM: improving Google’s cartographer 3D mapping**
+
+
+### Visual SLAM
+
+
 
 ## Path planning & navigation
 * **Coverage path planning for UAVs photogrammetry with energy and resolution constraints**
