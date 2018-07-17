@@ -14,9 +14,6 @@
 ### 2D object detection benchmark
 * **[Speed/accuracy trade-offs for modern convolutional object detectors](https://arxiv.org/pdf/1611.10012.pdf)**, J. Huang, et al., CVPR 2017
 
-### Etc
-* **[Traffic-sign detection and classification in the wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)**, Z. Zhu, et al, CVPR 2016
-
 ### Monocular 3D object detection
 * **Mono3D**: **[Monocular 3D object detection for autonomous driving](https://www.cs.toronto.edu/~urtasun/publications/chen_etal_cvpr16.pdf)**, X. Chen et al., CVPR 2016
 * **Deep MANTA**: **[Deep MANTA: A coarse-to-fine many-task network for joint 2d and 3d vehicle analysis from monocular image](https://arxiv.org/abs/1703.07570)**, F. Chabot et al., CVPR 2017
@@ -24,12 +21,14 @@
   - https://github.com/smallcorgi/3D-Deepbox
 * **3DVP**: **[Data-driven 3d voxel patterns for object category recognition](http://cvgl.stanford.edu/papers/xiang_cvpr15_3dvp.pdf)**, Y. Xiang et al., CVPR 2015
 
-
 ### Vision + Lidar 3D object detection
 * **[Multi-View 3D Object Detection Network for Autonomous Driving](https://arxiv.org/abs/1611.07759)**, X. Chen et al., CVPR 2017
 * **AVOD**: **[Joint 3D Proposal Generation and Object Detection from View Aggregation](https://arxiv.org/abs/1712.02294)**, J. Ku et al., 2018.
   - https://github.com/kujason/avod
 * **[Fusing Bird View LIDAR Point Cloud and Front View Camera Image for Deep Object Detection](https://arxiv.org/abs/1711.06703)**, Z. Wang et al., 2018.
+
+### Etc
+* **[Traffic-sign detection and classification in the wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)**, Z. Zhu, et al, CVPR 2016
 
 
 ## Point Cloud
