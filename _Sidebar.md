@@ -1,6 +1,6 @@
 
 ***
-**Deep Learning**
+[[Deep Learning]]
 
 [[General]]
 
@@ -17,9 +17,5 @@
 [[Reinforcement Learning]]
 
 ***
-**Robotics**
-
-[[aaa]]
-
-[[bbb]]
+[[Robotics]]
 
