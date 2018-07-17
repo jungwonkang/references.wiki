@@ -99,17 +99,5 @@
 <br/>
 
 
-## RNN
-
-
-## GAN
-
-
-## Reinforcement Learning
-
-
-## Etc
-
-
-
-
+## RNN, GAN, Reinforcement Learning
+To be updated
