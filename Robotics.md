@@ -69,6 +69,15 @@
 
 ### Visual SLAM
 
+* **ORB-SLAM**
+  - http://webdiis.unizar.es/~raulmur/orbslam/
+  - **ORB-SLAM: a versatile and accurate monocular SLAM system**, 2015
+  - **ORB-SLAM2: an Open-Source SLAM System for Monocular, Stereo and RGB-D Cameras**, 2017
+
+* **LSD-SLAM**
+  - https://vision.in.tum.de/research/vslam/lsdslam
+  - **LSD-SLAM: large-scale direct monocular SLAM**, ECCV 2014
+  - **Large-Scale Direct SLAM with Stereo Cameras**, IROS 2015
 <br/>
 
 
