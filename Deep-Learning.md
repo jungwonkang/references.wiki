@@ -13,13 +13,12 @@
 
 
 ### 2D object detection benchmark
-* J. Huang, et al., "[Speed/accuracy trade-offs for modern convolutional object detectors](https://arxiv.org/pdf/1611.10012.pdf)", CVPR 2017
+* **[Speed/accuracy trade-offs for modern convolutional object detectors](https://arxiv.org/pdf/1611.10012.pdf)**, J. Huang, et al., CVPR 2017
 
 
 ### Etc
 * Z. Zhu, et al, "[Traffic-Sign Detection and Classification in the Wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)", CVPR 2016
  
-* Y. Chen, et al, "[Domain Adaptive Faster R-CNN for Object Detection in the Wild](https://arxiv.org/abs/1803.03243)", CVPR 2018
 
 
 ### Monocular 3D object detection
@@ -41,6 +40,8 @@
 
 
 ## Domain Adaptation
+
+* **[Domain Adaptive Faster R-CNN for Object Detection in the Wild](https://arxiv.org/abs/1803.03243)**, Y. Chen, et al, CVPR 2018
 
 
 ## RNN
