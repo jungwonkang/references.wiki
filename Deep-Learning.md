@@ -42,9 +42,9 @@
 
 ### LiDAR 3D object detection
 * **[Multi-view 3D object detection network for autonomous driving](https://arxiv.org/abs/1611.07759)**, X. Chen et al., CVPR 2017
-* **AVOD**: **[Joint 3D proposal generation and object detection from view aggregation](https://arxiv.org/abs/1712.02294)**, J. Ku et al., 2018.
+* **AVOD**: **[Joint 3D proposal generation and object detection from view aggregation](https://arxiv.org/abs/1712.02294)**, J. Ku et al., 2018
   - https://github.com/kujason/avod
-* **[Fusing bird view LIDAR point cloud and front view camera image for deep object detection](https://arxiv.org/abs/1711.06703)**, Z. Wang et al., 2018.
+* **[Fusing bird view LIDAR point cloud and front view camera image for deep object detection](https://arxiv.org/abs/1711.06703)**, Z. Wang et al., 2018
 * **[Squeezeseg: convolutional neural nets with recurrent CRF for real-time road-object segmentation from 3d lidar point cloud](https://arxiv.org/pdf/1710.07368.pdf)**, B. Wu et al., 2017
   - https://github.com/BichenWuUCB/SqueezeSeg
 
