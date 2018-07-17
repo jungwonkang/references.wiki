@@ -46,7 +46,11 @@
 <br/>
 
 
-## Navigation
+## Path planning & navigation
+* **Coverage path planning for UAVs photogrammetry with energy and resolution constraints**
+
+* **Aerial coverage path planning applied to mapping**
+
 * **Mapping, planning and exploration with pose SLAM**, R. Valencia, 2017
 
 * **An architecture for robust UAV navigation in GPS-denied areas**
