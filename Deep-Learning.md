@@ -26,10 +26,10 @@
 
 
 ### Vision + Lidar 3D object detection
-* X. Chen, et al., "[Multi-View 3D Object Detection Network for Autonomous Driving](https://arxiv.org/abs/1611.07759)", CVPR 2017.
-* **AVOD**: J. Ku, et al., "[Joint 3D Proposal Generation and Object Detection from View Aggregation](https://arxiv.org/abs/1712.02294)", arXiv:1712.02294 [cs.CV], Mar 6 2018.
+* **[Multi-View 3D Object Detection Network for Autonomous Driving](https://arxiv.org/abs/1611.07759)**, X. Chen et al., CVPR 2017
+* **AVOD**: **[Joint 3D Proposal Generation and Object Detection from View Aggregation](https://arxiv.org/abs/1712.02294)**, J. Ku et al., 2018.
   - Github: https://github.com/kujason/avod
-* Z. Wang, et al., "[Fusing Bird View LIDAR Point Cloud and Front View Camera Image for Deep Object Detection](https://arxiv.org/abs/1711.06703)", arXiv:1711.06703 [cs.CV], Feb 14 2018.
+* **[Fusing Bird View LIDAR Point Cloud and Front View Camera Image for Deep Object Detection](https://arxiv.org/abs/1711.06703)**, Z. Wang et al., 2018.
 
 
 ## Segmentation
