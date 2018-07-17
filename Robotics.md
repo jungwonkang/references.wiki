@@ -1,5 +1,4 @@
 ## UWB
-
 * **A survey on indoor positioning technologies**
 
 * **Indoor aerial vehicle navigation using ultra wideband active two-way ranging**
@@ -11,6 +10,7 @@
 * **Graph optimization approach to localization with IMU and ultra-wideband measurements**
 
 <br/>
+
 
 ## SLAM-related
 
@@ -56,7 +56,12 @@
   - https://github.com/uzh-rpg/rpg_open_remode
   - **REMODE: probabilistic, monocular dense reconstruction in real time**, M. Pizzoli, ICRA 2014.
   - **Autonomous, vision-based flight and live dense 3D mapping with a quadrotor micro aerial vehicle**, M. Faessler, JFR 2015.
+
+* **[Uncertainty-aware receding horizon exploration and mapping using aerial robots](https://youtu.be/iveNtQyUut4)**
+
+* **[Autonomous quadrotor 3D mapping and exploration using exact occupancy probabilities](https://youtu.be/I_1rXV2XRqk)**
 <br/>
+
 
 ## Building UAV
 * **[Recent developments in aerial robotics: A survey and prototypes overview](https://arxiv.org/pdf/1711.10085.pdf)**, C. F. Liew et al., 2017
@@ -69,7 +74,14 @@
 
 ## Etc
 * **Quadrotors and accelerometers: state estimation with an improved dynamic model**
+
+* **[3D LIDAR Mapping (CSIRO)](https://research.csiro.au/robotics/tag/3d-lidar-mapping/)**
+
+* **[Mapping on Demand: Local Perception and 3D Navigation] (Univ of Bonn)](https://www.ais.uni-bonn.de/MoD/)**
 <br/>
+
+* **[Short-term UAV path-planning with monocular-inertial SLAM in the loop](https://youtu.be/Izn_vVb_M-E)**, ICRA 2017
+
 
 ## Article
 * **[Open source Visual SLAM evaluation](https://nicolovaligi.com/open-source-visual-slam-evaluation.html)**
@@ -80,6 +92,7 @@
 
 * **[A guide to using IMU (accelerometer and gyroscope devices) in embedded applications](http://www.starlino.com/imu_guide.html)**
 <br/>
+
 
 ## Keywords
 * **IMU preintegration**
