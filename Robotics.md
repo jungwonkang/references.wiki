@@ -76,9 +76,9 @@
 ## Uncategorized yet
 * **Quadrotors and accelerometers: state estimation with an improved dynamic model**
 
-* **[3D LIDAR Mapping (CSIRO)](https://research.csiro.au/robotics/tag/3d-lidar-mapping/)**
+* **[3D LIDAR mapping (CSIRO)](https://research.csiro.au/robotics/tag/3d-lidar-mapping/)**
 
-* **[Mapping on Demand: Local Perception and 3D Navigation (Univ of Bonn)](https://www.ais.uni-bonn.de/MoD/)**
+* **[Mapping on demand: local perception and 3D navigation (Univ of Bonn)](https://www.ais.uni-bonn.de/MoD/)**
 
 * **[Short-term UAV path-planning with monocular-inertial SLAM in the loop](https://youtu.be/Izn_vVb_M-E)**, ICRA 2017
 <br/>
