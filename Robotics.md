@@ -73,7 +73,7 @@
 <br/>
 
 
-## Etc
+## Uncategorized yet
 * **Quadrotors and accelerometers: state estimation with an improved dynamic model**
 
 * **[3D LIDAR Mapping (CSIRO)](https://research.csiro.au/robotics/tag/3d-lidar-mapping/)**
