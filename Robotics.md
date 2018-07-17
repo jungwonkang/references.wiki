@@ -42,8 +42,10 @@
 
 * **[Dense visual odometry and sensor fusion for UAV navigation](https://nicolovaligi.com/pages/research/2014_nicolo_valigi_dense_visual_odometry_and_sensor_fusion.pdf)**, N. Valigi, Master Thesis 2014.
 
-### IMU
-* **IMU preintegration on manifold for efficient visual-inertial maximum-a-posteriori estimation**
+### IMU Preintegration
+* **Visual-inertial-aided navigation for high-dynamic motion in built environments without initial conditions**
+  - **IMU preintegration on manifold for efficient visual-inertial maximum-a-posteriori estimation**
+  - **On-Manifold preintegration for real-time visual-inertial odometry**
 
 ### Visual-inertial
 * **VINS-Mono: a robust and versatile monocular visual-inertial state estimator**
