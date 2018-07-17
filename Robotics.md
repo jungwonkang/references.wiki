@@ -43,6 +43,7 @@
 
 * **[Build your own visual-inertial odometry aided cost-effective and open-source autonomous drone](https://arxiv.org/pdf/1708.06652.pdf)**, I. Sa et al., 2017
   - https://github.com/ethz-asl/mav_dji_ros_interface
+<br/>
 
 
 ## Navigation
