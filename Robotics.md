@@ -16,7 +16,6 @@
 * **Multi-modal mapping and localization of unmanned aerial robots based on UWB and RGB-D sensing**, F. J. Perez-Grau et al., IROS 2017
 
 * **Graph optimization approach to localization with IMU and ultra-wideband measurements**
-
 <br/>
 
 
@@ -56,7 +55,6 @@
 
 * **[Build your own visual-inertial odometry aided cost-effective and open-source autonomous drone](https://arxiv.org/pdf/1708.06652.pdf)**, I. Sa et al., 2017
   - https://github.com/ethz-asl/mav_dji_ros_interface
-<br/>
 
 ### LiDAR SLAM
 * **Real-time loop closure in 2D LIDAR SLAM**
@@ -64,9 +62,14 @@
   - **Improving google's cartographer 3D mapping by continuous-time SLAM**
   - **Continuous-time SLAM: improving Google’s cartographer 3D mapping**
 
+* **LOAM: lidar odometry and mapping in real-time**
+  - http://www.frc.ri.cmu.edu/~jizhang03/
+  - http://wiki.ros.org/loam_velodyne
+  - https://github.com/daobilige-su/loam_velodyne
 
 ### Visual SLAM
 
+<br/>
 
 
 ## Path planning & navigation
