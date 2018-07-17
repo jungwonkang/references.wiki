@@ -27,7 +27,12 @@
 * **[Fusing Bird View LIDAR Point Cloud and Front View Camera Image for Deep Object Detection](https://arxiv.org/abs/1711.06703)**, Z. Wang et al., 2018.
 
 ### Etc
-* **[Traffic-sign detection and classification in the wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)**, Z. Zhu, et al, CVPR 2016
+* **[Traffic-sign detection and classification in the wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)**, Z. Zhu et al, CVPR 2016
+<br/>
+
+
+## Segmentation
+* **[A Review on Deep Learning Techniques Applied to Semantic Segmentation](https://arxiv.org/pdf/1704.06857.pdf)**, A. Garcia-Garcia et al., 2017
 <br/>
 
 
@@ -72,9 +77,6 @@
 ## Utility
 * **[IMGAUG: python-based data augmentation library](https://github.com/aleju/imgaug)**
 <br/>
-
-
-## Segmentation
 
 
 ## RNN
