@@ -4,7 +4,6 @@
 ## Object Detection
 
 ### 2D bounding boxes
-
 * **Yolo-v1**: **[You Only Look Once: unified, real-time object detection](https://arxiv.org/abs/1506.02640)**, J. Redmon et al., CVPR 2016
   - **[Bounding box object detectors: understanding YOLO](http://christopher5106.github.io/object/detectors/2017/08/10/bounding-box-object-detectors-understanding-yolo.html)**, C. Bourez.
 * **Yolo-v2**: **[YOLO9000: better, faster, stronger](https://arxiv.org/abs/1612.08242)**, J. Redmon et al., CVPR 2017
@@ -30,6 +29,7 @@
 ### Etc
 * **[Traffic-sign detection and classification in the wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)**, Z. Zhu, et al, CVPR 2016
 <br/>
+
 
 ## Point Cloud Classification
 * **[Semantic3D.net: A new large-scale point cloud classification benchmark](https://arxiv.org/abs/1704.03847)**, T. Hackel, 2017
@@ -58,12 +58,18 @@
 <br/>
 
 
-## Segmentation
-
-
 ## Domain Adaptation
+* **[Unsupervised domain adaptation by backpropagation](https://arxiv.org/pdf/1409.7495.pdf)**, Y. Ganin et al., 2015
+  - **H-divergence theory**: [A theory of learning from different domains](http://www.alexkulesza.com/pubs/adapt_mlj10.pdf)
 
-* **[Domain Adaptive Faster R-CNN for Object Detection in the Wild](https://arxiv.org/abs/1803.03243)**, Y. Chen, et al., CVPR 2018
+* **[Domain-Adversarial Training of Neural Network](http://jmlr.org/papers/volume17/15-239/15-239.pdf)**, Y. Ganin et al., 2016
+    - **[Domain-Adversarial Neural Network in Tensorflow](https://github.com/pumpikano/tf-dann)**
+
+* **[Domain Adaptive Faster R-CNN for Object Detection in the Wild](https://arxiv.org/abs/1803.03243)**, Y. Chen et al., CVPR 2018
+<br/>
+
+
+## Segmentation
 
 
 ## RNN
