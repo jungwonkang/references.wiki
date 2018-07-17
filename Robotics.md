@@ -22,6 +22,11 @@
 
 ## SLAM-related
 
+### General
+* **[Past, present, and future of SLAM: towards the robust-perception age](https://arxiv.org/pdf/1606.05830.pdf)**
+
+* **[Simultaneous localization and mapping: a survey of current trends in autonomous driving](https://hal.archives-ouvertes.fr/hal-01615897/file/2017-simultaneous_localization_and_mapping_a_survey_of_current_trends_in_autonomous_driving.pdf)**
+
 ### Smoothing
 * **Factor graph based incremental smoothing in inertial navigation systems**
 
