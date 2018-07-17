@@ -41,10 +41,10 @@
 * **3DVP**: **[Data-driven 3d voxel patterns for object category recognition](http://cvgl.stanford.edu/papers/xiang_cvpr15_3dvp.pdf)**, Y. Xiang et al., CVPR 2015
 
 ### Vision + Lidar 3D object detection
-* **[Multi-View 3D Object Detection Network for Autonomous Driving](https://arxiv.org/abs/1611.07759)**, X. Chen et al., CVPR 2017
-* **AVOD**: **[Joint 3D Proposal Generation and Object Detection from View Aggregation](https://arxiv.org/abs/1712.02294)**, J. Ku et al., 2018.
+* **[Multi-view 3D object detection network for autonomous driving](https://arxiv.org/abs/1611.07759)**, X. Chen et al., CVPR 2017
+* **AVOD**: **[Joint 3D proposal generation and object detection from view aggregation](https://arxiv.org/abs/1712.02294)**, J. Ku et al., 2018.
   - https://github.com/kujason/avod
-* **[Fusing Bird View LIDAR Point Cloud and Front View Camera Image for Deep Object Detection](https://arxiv.org/abs/1711.06703)**, Z. Wang et al., 2018.
+* **[Fusing bird view LIDAR point cloud and front view camera image for deep object detection](https://arxiv.org/abs/1711.06703)**, Z. Wang et al., 2018.
 
 ### Etc
 * **[Traffic-sign detection and classification in the wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)**, Z. Zhu et al, CVPR 2016
