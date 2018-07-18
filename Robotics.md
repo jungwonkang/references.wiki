@@ -132,7 +132,7 @@
 
 
 ## Article
-* **[Open source Visual SLAM evaluation](https://nicolovaligi.com/open-source-visual-slam-evaluation.html)**
+* **[Open source visual SLAM evaluation](https://nicolovaligi.com/open-source-visual-slam-evaluation.html)**
 
 * **[How can deep learning help robotics and SLAM](https://nicolovaligi.com/deep-learning-robotics-slam.html)**
 
