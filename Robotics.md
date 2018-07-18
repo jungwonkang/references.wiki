@@ -53,6 +53,8 @@
 * **VINS-Mono: a robust and versatile monocular visual-inertial state estimator**
   - https://github.com/HKUST-Aerial-Robotics/VINS-Mono
 
+* **Monocular visual-inertial SLAM: continuous preintegration and reliable initialization**
+
 * **Adaptive monocular visual-inertial SLAM for real-time augmented reality applications in mobile devices**
 
 * **Monocular visual-inertial SLAM for fixed-wing UAVs using sliding window based nonlinear optimization**
