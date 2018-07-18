@@ -35,6 +35,8 @@
 
 * **Concurrent filtering and smoothing: a parallel architecture for real-time navigation and full smoothing**
 
+* **[A practical introduction to pose-graph SLAM with ROS](http://sauravag.com/2017/07/an-practical-introduction-to-pose-graph-slam/)**
+
 ### Filtering and smoothing
 * **Real-time monocular SLAM: why filter?**
 
