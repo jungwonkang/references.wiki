@@ -64,6 +64,8 @@
 * **[Build your own visual-inertial odometry aided cost-effective and open-source autonomous drone](https://arxiv.org/pdf/1708.06652.pdf)**, I. Sa et al., 2017
   - https://github.com/ethz-asl/mav_dji_ros_interface
 
+* **[A benchmark comparison of monocular visual-inertial odometry algorithms for flying robots](http://rpg.ifi.uzh.ch/docs/ICRA18_Delmerico.pdf)**, J. Delmerico, ICRA 2018
+
 ### LiDAR SLAM
 * **Real-time loop closure in 2D LIDAR SLAM**
   - Cartographer: https://github.com/googlecartographer
