@@ -140,7 +140,7 @@
 
 * **[A guide to using IMU (accelerometer and gyroscope devices) in embedded applications](http://www.starlino.com/imu_guide.html)**
 
-* **[Accelerometer & Gyro Tutorial](https://www.instructables.com/id/Accelerometer-Gyro-Tutorial/)**
+* **[Accelerometer & gyro tutorial](https://www.instructables.com/id/Accelerometer-Gyro-Tutorial/)**
 <br/>
 
 
