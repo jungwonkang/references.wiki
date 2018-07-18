@@ -139,6 +139,8 @@
 * **[Adding an accelerometer](https://nicolovaligi.com/robotics-for-developers/adding-accelerometer.html)**
 
 * **[A guide to using IMU (accelerometer and gyroscope devices) in embedded applications](http://www.starlino.com/imu_guide.html)**
+
+* **[Accelerometer & Gyro Tutorial](https://www.instructables.com/id/Accelerometer-Gyro-Tutorial/)**
 <br/>
 
 
