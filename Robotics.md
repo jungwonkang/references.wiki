@@ -49,7 +49,7 @@
 ### IMU Preintegration
 * **Visual-inertial-aided navigation for high-dynamic motion in built environments without initial conditions**
   - **IMU preintegration on manifold for efficient visual-inertial maximum-a-posteriori estimation**
-  - **On-Manifold preintegration for real-time visual-inertial odometry**
+  - **On-manifold preintegration for real-time visual-inertial odometry**
 
 ### Visual-inertial
 * **VINS-Mono: a robust and versatile monocular visual-inertial state estimator**
