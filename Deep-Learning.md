@@ -103,7 +103,7 @@
 
 
 ## RNN
-* **[Understanding LSTM Networks (by Colah)](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)**
+* **[Understanding LSTM networks (by Colah)](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)**
 <br/>
 
 
