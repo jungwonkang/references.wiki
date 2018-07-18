@@ -102,5 +102,11 @@
 <br/>
 
 
-## RNN, GAN, Reinforcement Learning
+## RNN
+* **[Understanding LSTM Networks (by Colah)](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)**
+<br/>
+
+
+## To be updated
+GAN, Reinforcement Learning
 To be updated
