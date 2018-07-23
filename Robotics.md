@@ -16,6 +16,7 @@
 * **Multi-modal mapping and localization of unmanned aerial robots based on UWB and RGB-D sensing**, F. J. Perez-Grau et al., IROS 2017
 
 * **Graph optimization approach to localization with IMU and ultra-wideband measurements**
+  - **[GOMSF: Graph-optimization based multi-sensor fusion for robust UAV pose estimation](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/248934/ICRA18_0836_FI.pdf?sequence=1&isAllowed=y)**
 <br/>
 
 
