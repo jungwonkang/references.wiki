@@ -98,6 +98,8 @@
 
 * **Mapping, planning and exploration with pose SLAM**, R. Valencia, 2017
 
+* **[Mapping, planning and detection strategies for autonomous exploration](https://pdfs.semanticscholar.org/554a/c3a942078ed8ea733828b7801d3c7e63fae6.pdf)**, JFR 2014
+
 * **An architecture for robust UAV navigation in GPS-denied areas**
 
 * **Autonomous, flying 3D scanner**
