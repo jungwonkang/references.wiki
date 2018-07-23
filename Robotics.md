@@ -30,6 +30,8 @@
 ### Smoothing
 * **[A tutorial on graph-based SLAM](http://www2.informatik.uni-freiburg.de/~stachnis/pdf/grisetti10titsmag.pdf)**
 
+* **[iSAM in depth](https://people.csail.mit.edu/kaess/isam/doc/Tutorial.html)**
+
 * **Factor graph based incremental smoothing in inertial navigation systems**
 
 * **Information fusion in navigation systems via factor graph based incremental smoothing**
