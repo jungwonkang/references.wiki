@@ -1,3 +1,8 @@
+## Fundamental
+
+* [**State estimation for robotics (by Tim Barfoot)**](http://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser17.pdf)
+<br/>
+
 ## UWB
 * **A survey on indoor positioning technologies**
 
