@@ -1,6 +1,10 @@
 ## Fundamental
 
 * [**State estimation for robotics (by Tim Barfoot)**](http://asrl.utias.utoronto.ca/~tdb/bib/barfoot_ser17.pdf)
+
+* [**Robotics vision and control:Fundamental algorithms in matlab second ed (by P. Corke)**](http://petercorke.com/wordpress/rvc/)
+  - http://petercorke.com/wordpress/toolboxes/robotics-toolbox#Downloading_the_Toolbox
+  - https://github.com/petercorke/robotics-toolbox-matlab
 <br/>
 
 ## UWB
