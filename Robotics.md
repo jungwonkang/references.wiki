@@ -168,7 +168,9 @@
 
 ## Keywords
 * **IMU preintegration**
-* **[Lie groups, Lie algebra, Lie vector](https://blog.naver.com/jkcha76/221297082940)**
+* **Lie groups, Lie algebra, Lie vector**
+  - https://blog.naver.com/jkcha76/221297082940
+  - https://www.slideshare.net/TerryTaewoongUm/lie-group-for-robot-mechanics
 * **[SO(3), SE(3)](http://jinyongjeong.github.io/2016/06/07/se3_so3_transformation/)**
 * **Quaternion**
   - **[Understanding quaternions](http://www.chrobotics.com/library/understanding-quaternions)**
@@ -178,4 +180,4 @@
 * **Continuous-time SLAM**
 * **NED (North-East Down), ENU (East-North Up)**
 * **FRD (Front Right Down), FLU (Front Left Up)**
-
+<br/>
