@@ -5,6 +5,8 @@
 * [**Robotics vision and control:Fundamental algorithms in matlab second ed (by P. Corke)**](http://petercorke.com/wordpress/rvc/)
   - http://petercorke.com/wordpress/toolboxes/robotics-toolbox#Downloading_the_Toolbox
   - https://github.com/petercorke/robotics-toolbox-matlab
+  - [**Robotics toolbox for matlab  (release 9)**](http://www.petercorke.com/RTB/robot.pdf)
+  - [**Machine vision toolbox for matlab (release 3)**](http://www.petercorke.com/MVTB/vision.pdf)
 
 * [**Lie groups and lie algebras in robotics**](https://pdfs.semanticscholar.org/ec46/01c4bf6a8c4072bc16de38766c6d596e0e67.pdf)
 
