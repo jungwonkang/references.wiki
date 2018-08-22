@@ -87,6 +87,16 @@
 
 * **[A benchmark comparison of monocular visual-inertial odometry algorithms for flying robots](http://rpg.ifi.uzh.ch/docs/ICRA18_Delmerico.pdf)**, J. Delmerico, ICRA 2018
 
+### Visual-inertial Using MSCKF
+
+* **A multi-state constraint Kalman filter for vision-aided inertial navigation**
+
+* **Model-aided monocular visual-inertial state estimation and dense mapping**
+
+* **Robust stereo visual inertial odometry for fast autonomous flight**
+
+* **The battle for filter supremacy: a comparative study of the multi-state constraint Kalman filter and the sliding window filter**
+
 ### LiDAR SLAM
 * **Real-time loop closure in 2D LIDAR SLAM**
   - Cartographer: https://github.com/googlecartographer
