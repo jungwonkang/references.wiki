@@ -96,6 +96,7 @@
 * **[Robust stereo visual inertial odometry for fast autonomous flight](https://arxiv.org/abs/1712.00036)**
 
 * **[The battle for filter supremacy: a comparative study of the multi-state constraint Kalman filter and the sliding window filter](http://www.starslab.ca/wp-content/papercite-data/pdf/2015_clement_battle.pdf)**
+  - https://github.com/utiasSTARS/msckf-swf-comparison
 
 ### LiDAR SLAM
 * **Real-time loop closure in 2D LIDAR SLAM**
