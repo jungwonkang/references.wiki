@@ -108,7 +108,7 @@
 
 
 ## Personal
-* [Taehoon Kim](https://carpedm20.github.io/)
+* [Taehoon Kim (in OpenAI)](https://carpedm20.github.io/)
 
 
 ## To be updated
