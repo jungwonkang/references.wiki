@@ -107,10 +107,16 @@
 <br/>
 
 
+## GAN
+* https://github.com/YBIGTA/Deep_learning/blob/master/GAN/2017-09-23-BEGAN-review.markdown
+
+
 ## Personal
+* [Hwalsuk Lee (in Naver)](https://github.com/hwalsuklee)
 * [Taehoon Kim (in OpenAI)](https://carpedm20.github.io/)
 
 
+
 ## To be updated
-GAN, Reinforcement Learning
+Reinforcement Learning
 To be updated
