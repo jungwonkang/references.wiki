@@ -107,6 +107,10 @@
 <br/>
 
 
+## Personal
+* [Taehoon Kim](https://carpedm20.github.io/)
+
+
 ## To be updated
 GAN, Reinforcement Learning
 To be updated
