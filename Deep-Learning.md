@@ -115,6 +115,24 @@
 * [Hwalsuk Lee (in Naver)](https://github.com/hwalsuklee)
 * [Taehoon Kim (in OpenAI)](https://carpedm20.github.io/)
 
+## Videos
+* [Tutorial: Deep Learning for Objects and Scenes - Part 1](https://youtu.be/jHv37mKAhV4)
+
+* [Tutorial: Deep Learning for Objects and Scenes - Part 2](https://youtu.be/pK6XAk95kUY)
+
+* [Lecture Collection | Convolutional Neural Networks for Visual Recognition (Spring 2017)](https://www.youtube.com/watch?v=vT1JzLTH4G4&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv)
+
+* [Lecture 11 | Detection and Segmentation (Stanford University School of Engineering)](https://youtu.be/nDPWywWRIRo)
+
+* [Unsupervised Pixel-Level Domain Adaptation With Generative Adversarial Networks](https://youtu.be/VhsTrWPvjcA)
+
+* [Tutorial on Generative adversarial networks - Domain Adversarial Learning](https://youtu.be/uUUvieVxCMs)
+
+* [Tutorial on Generative adversarial networks - GANs as Learned Loss Functions](https://youtu.be/eHQglSbS1zM)
+
+* [Lesson 12: Deep Learning Part 2 2018 - Generative Adversarial Networks (GANs)](https://youtu.be/ondivPiwQho)
+
+* [Lecture 16 | Adversarial Examples and Adversarial Training](https://youtu.be/CIfsB_EYsVI)
 
 
 ## To be updated
