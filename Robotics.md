@@ -122,6 +122,9 @@
   - **Large-Scale Direct SLAM with Stereo Cameras**, IROS 2015
 <br/>
 
+## Implementation
+* [GSLAM: A General Simultaneous Localization and Mapping Framework](https://github.com/zdzhaoyong/GSLAM)
+<br/>
 
 ## Path planning & navigation
 * **Coverage path planning for UAVs photogrammetry with energy and resolution constraints**
