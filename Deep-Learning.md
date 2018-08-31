@@ -120,10 +120,6 @@
 
 * [Tutorial: Deep Learning for Objects and Scenes - Part 2](https://youtu.be/pK6XAk95kUY)
 
-* [Lecture Collection | Convolutional Neural Networks for Visual Recognition (Spring 2017)](https://www.youtube.com/watch?v=vT1JzLTH4G4&list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv)
-
-* [Lecture 11 | Detection and Segmentation (Stanford University School of Engineering)](https://youtu.be/nDPWywWRIRo)
-
 * [Unsupervised Pixel-Level Domain Adaptation With Generative Adversarial Networks](https://youtu.be/VhsTrWPvjcA)
 
 * [Tutorial on Generative adversarial networks - Domain Adversarial Learning](https://youtu.be/uUUvieVxCMs)
@@ -132,8 +128,10 @@
 
 * [Lesson 12: Deep Learning Part 2 2018 - Generative Adversarial Networks (GANs)](https://youtu.be/ondivPiwQho)
 
-* [Lecture 16 | Adversarial Examples and Adversarial Training](https://youtu.be/CIfsB_EYsVI)
-
+* [CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/)
+  - [2017 Lecture Videos](https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv)
+  - [Schedule and Syllabus](http://cs231n.stanford.edu/2017/syllabus)
+  - [Course Notes](http://cs231n.github.io/)
 
 ## To be updated
 Reinforcement Learning
