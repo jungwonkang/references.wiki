@@ -116,7 +116,7 @@
 * [Taehoon Kim (in OpenAI)](https://carpedm20.github.io/)
 
 ## Videos
-* CVPR 2017 Tutorial: Deep Learning for Objects and Scenes
+* CVPR 2017 tutorial: deep learning for objects and scenes
   - [Part 1](https://youtu.be/jHv37mKAhV4)
   - [Part 2](https://youtu.be/pK6XAk95kUY)
 
