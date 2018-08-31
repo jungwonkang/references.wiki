@@ -118,7 +118,6 @@
 ## Videos
 * CVPR 2017 Tutorial: Deep Learning for Objects and Scenes
   - [Part 1](https://youtu.be/jHv37mKAhV4)
-
   - [Part 2](https://youtu.be/pK6XAk95kUY)
 
 * [Unsupervised Pixel-Level Domain Adaptation With Generative Adversarial Networks](https://youtu.be/VhsTrWPvjcA)
