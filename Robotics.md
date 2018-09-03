@@ -26,6 +26,7 @@
 * **Self-calibrating multi-sensor fusion with probabilistic measurement validation for seamless sensor switching on a UAV**, K. Hausman et al., ICRA 2016
 
 * **Ultra-wideband-based localization for quadcopter navigation**, K. Guo et al., 2016
+  - EKF with UWB only (without IMU)
 
 * **Ultra-wideband aided fast localization and mapping system**, C. Wang et al., IROS 2017
 
