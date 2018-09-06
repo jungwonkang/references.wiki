@@ -49,7 +49,7 @@
   - https://github.com/BichenWuUCB/SqueezeSeg
 
 
-### Object detectors
+### Object detectors (Thanks to Mr. Moon)
 1st stage methods without anchors
   - OverFeat(2013, https://arxiv.org/abs/1312.6229)
   - MultiBox(2014, https://arxiv.org/abs/1312.2249)
@@ -144,6 +144,7 @@
 * [BEGAN: Boundary Equilibrium Generative Adversarial Networks](https://github.com/YBIGTA/Deep_learning/blob/master/GAN/2017-09-23-BEGAN-review.markdown)
 * [All about the GANs](https://hollobit.github.io/All-About-the-GAN/)
 * [GAN Lab - Play with GANs in your browser!](https://poloclub.github.io/ganlab/)
+* [GAN을 이용한 Image to Image Translation: Pix2Pix, CycleGAN, DiscoGAN](https://taeoh-kim.github.io/blog/gan%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-image-to-image-translation-pix2pix-cyclegan-discogan/)
 <br/>
 
 
