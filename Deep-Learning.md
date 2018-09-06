@@ -108,7 +108,14 @@
 
 
 ## GAN
-* https://github.com/YBIGTA/Deep_learning/blob/master/GAN/2017-09-23-BEGAN-review.markdown
+* [BEGAN: Boundary Equilibrium Generative Adversarial Networks](https://github.com/YBIGTA/Deep_learning/blob/master/GAN/2017-09-23-BEGAN-review.markdown)
+* [All about the GANs](https://hollobit.github.io/All-About-the-GAN/)
+<br/>
+
+
+## Reinforcement Learning
+* [Reinforcement Learning: a comprehensive introduction [Part 0]](https://www.lpalmieri.com/posts/rl-introduction-00/)
+<br/>
 
 
 ## Personal
@@ -135,5 +142,4 @@
   - [Course Notes](http://cs231n.github.io/)
 
 ## To be updated
-Reinforcement Learning
 To be updated
