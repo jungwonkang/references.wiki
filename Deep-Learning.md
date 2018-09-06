@@ -50,6 +50,7 @@
 
 ### Etc
 * **[Traffic-sign detection and classification in the wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)**, Z. Zhu et al, CVPR 2016
+* **[EAST: an efficient and accurate scene text detector](https://github.com/argman/EAST)**
 <br/>
 
 
