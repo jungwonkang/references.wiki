@@ -44,6 +44,10 @@
 
 * **[Simultaneous localization and mapping: a survey of current trends in autonomous driving](https://hal.archives-ouvertes.fr/hal-01615897/file/2017-simultaneous_localization_and_mapping_a_survey_of_current_trends_in_autonomous_driving.pdf)**
 
+* **[SLAMBench2: Multi-Objective Head-to-Head Benchmarking for Visual SLAM](https://arxiv.org/abs/1808.06820)**
+  - https://github.com/pamela-project/slambench2
+
+
 ### Smoothing
 * **[A tutorial on graph-based SLAM](http://www2.informatik.uni-freiburg.de/~stachnis/pdf/grisetti10titsmag.pdf)**
 
