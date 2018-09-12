@@ -176,6 +176,8 @@
   - [2017 Lecture Videos](https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv)
   - [Schedule and Syllabus](http://cs231n.stanford.edu/2017/syllabus)
   - [Course Notes](http://cs231n.github.io/)
+<br/>
 
-## To be updated
-To be updated
+## Etc
+* [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
+<br/>
