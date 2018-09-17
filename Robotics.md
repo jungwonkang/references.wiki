@@ -161,10 +161,9 @@
 * **Build your own quadrotor**, H Lim et al., 2012
 
 * **[DIY Drone: how to build a quadcopter](https://maker.pro/custom/projects/diy-quadcopter-tutorial)**
-<br/>
 
 * https://www.robotshop.com/blog/en/make-uav-lesson-1-platform-rtf-arf-kit-custom-13989
-
+<br/>
 
 
 ## Uncategorized yet
