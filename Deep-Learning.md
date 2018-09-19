@@ -158,6 +158,9 @@
 * [Hwalsuk Lee (in Naver)](https://github.com/hwalsuklee)
 * [Taehoon Kim (in OpenAI)](https://carpedm20.github.io/)
 * [Yunjey Choi](https://github.com/yunjey/StarGAN)
+* [Shenlong Wang](http://www.cs.toronto.edu/~slwang/)
+<br/>
+
 
 ## Videos
 * CVPR 2017 tutorial: deep learning for objects and scenes
