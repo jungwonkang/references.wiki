@@ -158,6 +158,7 @@
 * [Hwalsuk Lee (in Naver)](https://github.com/hwalsuklee)
 * [Taehoon Kim (in OpenAI)](https://carpedm20.github.io/)
 * [Yunjey Choi](https://github.com/yunjey/StarGAN)
+* [R. Urtasun](http://www.cs.toronto.edu/~urtasun/)
 * [Shenlong Wang](http://www.cs.toronto.edu/~slwang/)
 <br/>
 
@@ -183,4 +184,6 @@
 
 ## Etc
 * [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
+
+* [Uber ATG](https://www.uber.com/info/atg/)
 <br/>
