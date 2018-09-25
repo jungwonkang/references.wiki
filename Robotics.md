@@ -176,9 +176,9 @@
 * **[Short-term UAV path-planning with monocular-inertial SLAM in the loop](https://youtu.be/Izn_vVb_M-E)**, ICRA 2017
 
 * **Survey on computer vision for UAVs: current developments and trends**
+
+* **[Unmanned aerial vehicles: a survey on civil applications and key research challenges](https://arxiv.org/pdf/1805.00881.pdf)**
 <br/>
-
-
 
 
 ## Article
