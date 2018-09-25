@@ -174,7 +174,11 @@
 * **[Mapping on demand: local perception and 3D navigation (Univ of Bonn)](https://www.ais.uni-bonn.de/MoD/)**
 
 * **[Short-term UAV path-planning with monocular-inertial SLAM in the loop](https://youtu.be/Izn_vVb_M-E)**, ICRA 2017
+
+* **[Survey on computer vision for UAVs: current developments and trends]**
 <br/>
+
+
 
 
 ## Article
