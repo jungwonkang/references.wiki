@@ -1,9 +1,9 @@
 ***
-[[Deep General]]
+[[Deep-General]]
 
-[[Deep OD SEG]]
+[[Deep-OD-SEG]]
 
-[[Deep Etc]]
+[[Deep-Etc]]
 ***
 [[3D Point Cloud with Deep]]
 ***
