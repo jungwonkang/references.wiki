@@ -1,14 +1,44 @@
-## Object Detection
+## 2D Object Detection
 
-### 2D bounding boxes
+### Survey/Benchmark
+* **[Speed/accuracy trade-offs for modern convolutional object detectors](https://arxiv.org/pdf/1611.10012.pdf)**, J. Huang, et al., CVPR 2017
+
+### Yolo
 * **Yolo-v1**: **[You Only Look Once: unified, real-time object detection](https://arxiv.org/abs/1506.02640)**, J. Redmon et al., CVPR 2016
   - **[Bounding box object detectors: understanding YOLO](http://christopher5106.github.io/object/detectors/2017/08/10/bounding-box-object-detectors-understanding-yolo.html)**, C. Bourez.
 * **Yolo-v2**: **[YOLO9000: better, faster, stronger](https://arxiv.org/abs/1612.08242)**, J. Redmon et al., CVPR 2017
   - **[Darkflow - tensorflow version of darknet](https://github.com/thtrieu/darkflow)**
 * **Yolo-v3**: **[YOLOv3: an incremental improvement](https://pjreddie.com/media/files/papers/YOLOv3.pdf)**, J. Redmon et al., Tech Report, 2018
 
-### 2D object detection benchmark
-* **[Speed/accuracy trade-offs for modern convolutional object detectors](https://arxiv.org/pdf/1611.10012.pdf)**, J. Huang, et al., CVPR 2017
+
+### 1st stage methods without anchors (Thanks to Mr. Moon)
+  - OverFeat, 2013, https://arxiv.org/abs/1312.6229
+  - MultiBox, 2014, https://arxiv.org/abs/1312.2249
+  - DenseBox, 2015, https://arxiv.org/abs/1509.04874
+  - YOLO, 2015, https://arxiv.org/abs/1506.02640
+  - UnitBox, 2016, https://arxiv.org/abs/1608.01471
+  - EAST, 2017, https://arxiv.org/abs/1704.03155
+  - SFace, 2018, https://arxiv.org/abs/1804.06559
+
+### 1st stage methods with anchors
+  - SSD, 2015, https://arxiv.org/abs/1512.02325
+  - YOLOv2, 2016, https://arxiv.org/abs/1612.08242
+  - DSSD, 2017, https://arxiv.org/abs/1701.06659
+  - RON, 2017, https://arxiv.org/abs/1707.01691
+  - RetinaNet, 2017, https://arxiv.org/abs/1708.02002
+  - YOLOv3, 2018, https://arxiv.org/abs/1804.02767
+
+### 2nd stage methods
+  - RCNN, 2014, https://arxiv.org/abs/1311.2524v5
+  - Fast RCNN, 2015, https://arxiv.org/abs/1504.08083
+  - Faster RCNN, 2015, https://arxiv.org/abs/1506.01497
+  - RFCN, 2016, https://arxiv.org/abs/1605.06409
+  - Light-Head RCNN, 2017, https://arxiv.org/abs/1711.07264
+  - FPN, 2017, https://arxiv.org/abs/1612.03144
+  - Mask RCNN, 2017, https://arxiv.org/abs/1703.06870
+  - RFCN++, 2018, http://www.skicyyu.org/Paper/RFCN_plus_plus.pdf
+  - MegDet, 2018, https://arxiv.org/abs/1711.07240
+  - DetNet, 2018, https://arxiv.org/abs/1804.06215
 
 ### Monocular 3D object detection
 * **Mono3D**: **[Monocular 3D object detection for autonomous driving](https://www.cs.toronto.edu/~urtasun/publications/chen_etal_cvpr16.pdf)**, X. Chen et al., CVPR 2016
@@ -16,6 +46,13 @@
 * **Deep3DBox**: **[3d bounding box estimation using deep learning and geometry](https://arxiv.org/abs/1612.00496)**, A. Mousavian et al., CVPR 2017
   - https://github.com/smallcorgi/3D-Deepbox
 * **3DVP**: **[Data-driven 3d voxel patterns for object category recognition](http://cvgl.stanford.edu/papers/xiang_cvpr15_3dvp.pdf)**, Y. Xiang et al., CVPR 2015
+
+### Slide
+https://zsc.github.io/megvii-pku-dl-course/slides/Lecture6(Object%20Detection).pdf
+<br/>
+<br/>
+
+## 3D Object Detection
 
 ### LiDAR 3D object detection
 * **[Multi-view 3D object detection network for autonomous driving](https://arxiv.org/abs/1611.07759)**, X. Chen et al., CVPR 2017
@@ -26,36 +63,6 @@
   - https://github.com/BichenWuUCB/SqueezeSeg
 
 
-### Object detectors (Thanks to Mr. Moon)
-1st stage methods without anchors
-  - OverFeat(2013, https://arxiv.org/abs/1312.6229)
-  - MultiBox(2014, https://arxiv.org/abs/1312.2249)
-  - DenseBox(2015, https://arxiv.org/abs/1509.04874)
-  - YOLO(2015, https://arxiv.org/abs/1506.02640)
-  - UnitBox(2016, https://arxiv.org/abs/1608.01471)
-  - EAST(2017, https://arxiv.org/abs/1704.03155)
-  - SFace(2018, https://arxiv.org/abs/1804.06559)
-
-1st stage methods with anchors
-  - SSD(2015, https://arxiv.org/abs/1512.02325)
-  - YOLOv2(=YOLO9000, 2016, https://arxiv.org/abs/1612.08242)
-  - DSSD(2017, https://arxiv.org/abs/1701.06659)
-  - RON(2017, https://arxiv.org/abs/1707.01691)
-  - RetinaNet(2017, https://arxiv.org/abs/1708.02002)
-  - YOLOv3(2018, https://arxiv.org/abs/1804.02767)
-
-2nd stage methods
-  - RCNN(2014, https://arxiv.org/abs/1311.2524v5)
-  - Fast RCNN(2015, https://arxiv.org/abs/1504.08083)
-  - Faster RCNN(2015, https://arxiv.org/abs/1506.01497)
-  - RFCN(2016, https://arxiv.org/abs/1605.06409)
-  - Light-Head RCNN(2017, https://arxiv.org/abs/1711.07264)
-  - FPN(2017, https://arxiv.org/abs/1612.03144)
-  - Mask RCNN(2017, https://arxiv.org/abs/1703.06870)
-  - RFCN++(2018, https://www.aaai.org/…/index.p…/AAAI/AAAI18/paper/view/16463)
-  - MegDet(2018, https://arxiv.org/abs/1711.07240)
-  - DetNet(2018, https://arxiv.org/abs/1804.06215)
-<br/>
 
 
 ### Etc
@@ -64,12 +71,14 @@
 <br/>
 
 
-## Segmentation
+## 2D Segmentation (Image pixel-wise segmentation)
+
 * **[A review on deep learning techniques applied to semantic segmentation](https://arxiv.org/pdf/1704.06857.pdf)**, A. Garcia-Garcia et al., 2017
 <br/>
 
 
-## Point Cloud Classification
+## 3D Segmentation (Point cloud segmentation)
+
 * **[Semantic3D.net: A new large-scale point cloud classification benchmark](https://arxiv.org/abs/1704.03847)**, T. Hackel et al., 2017
   - **[Large-scale point cloud classification benchmark](http://www.semantic3d.net/)**
   - https://github.com/nsavinov/semantic3dnet
