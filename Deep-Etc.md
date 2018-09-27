@@ -11,6 +11,11 @@
 <br/>
 
 
+## GCN(Graph Convolutional Network)
+* [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
+<br/>
+
+
 ## RNN
 * **[Understanding LSTM networks (by Colah)](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)**
 * **[LSTM (in Korean)](https://youtu.be/bX6GLbpw-A4)**
@@ -68,8 +73,6 @@
 <br/>
 
 ## Etc
-* [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
-
 * [Lunit tech blog (in Korean)](https://blog.lunit.io/)
 
 * https://blog.openai.com/adversarial-example-research/
