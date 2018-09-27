@@ -55,7 +55,7 @@ https://zsc.github.io/megvii-pku-dl-course/slides/Lecture6(Object%20Detection).p
 ## 3D Object Detection
 
 ### LiDAR 3D object detection
-* **[Multi-view 3D object detection network for autonomous driving](https://arxiv.org/abs/1611.07759)**, X. Chen et al., CVPR 2017
+* **[Multi-view 3D object detection network for autonomous driving (MV3D)](https://arxiv.org/abs/1611.07759)**, X. Chen et al., CVPR 2017
 * **AVOD**: **[Joint 3D proposal generation and object detection from view aggregation](https://arxiv.org/abs/1712.02294)**, J. Ku et al., 2018
   - https://github.com/kujason/avod
 * **[Fusing bird view LIDAR point cloud and front view camera image for deep object detection](https://arxiv.org/abs/1711.06703)**, Z. Wang et al., 2018
