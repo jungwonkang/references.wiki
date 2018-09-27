@@ -30,13 +30,17 @@
 <br/>
 
 
-## Personal
+## Personal and Group
+**Personal**
 * [Hwalsuk Lee (in Naver)](https://github.com/hwalsuklee)
 * [Taehoon Kim (in OpenAI)](https://carpedm20.github.io/)
 * [Yunjey Choi](https://github.com/yunjey/StarGAN)
 * [Sanja Fidler](https://www.cs.utoronto.ca/~fidler/)
 * [Raquel Urtasun](http://www.cs.toronto.edu/~urtasun/)
 * [Shenlong Wang](http://www.cs.toronto.edu/~slwang/)
+
+**Group**
+* [Uber ATG](https://www.uber.com/info/atg/)
 <br/>
 
 
@@ -68,5 +72,5 @@
 
 * [Lunit tech blog (in Korean)](https://blog.lunit.io/)
 
-* [Uber ATG](https://www.uber.com/info/atg/)
+* https://blog.openai.com/adversarial-example-research/
 <br/>
