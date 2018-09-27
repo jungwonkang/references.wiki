@@ -1,8 +1,10 @@
-## General
+## Book
 * **Deep learning**, Ian Goodfellow et al., 2016
   - Original (provides no PDF): http://www.deeplearningbook.org/
   - PDF version: https://github.com/janishar/mit-deep-learning-book-pdf
+<br/>
 
+## Article
 * **Deep learning for visual understanding** (in IEEE SPM, 34(6) 2017, 35(1) 2018)
   - Advanced deep-learning techniques for salient and category-specific object detection: a survey
   - Conditional random fields meet deep neural networks for semantic segmentation
