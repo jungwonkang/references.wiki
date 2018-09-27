@@ -1,1 +1,73 @@
-.
+
+
+
+
+## Domain Adaptation
+* **[Unsupervised domain adaptation by backpropagation](https://arxiv.org/pdf/1409.7495.pdf)**, Y. Ganin et al., 2015
+  - **H-divergence theory**: **[A theory of learning from different domains](http://www.alexkulesza.com/pubs/adapt_mlj10.pdf)**
+
+* **[Domain-adversarial training of neural network](http://jmlr.org/papers/volume17/15-239/15-239.pdf)**, Y. Ganin et al., 2016
+    - **[Domain-adversarial neural network in tensorflow](https://github.com/pumpikano/tf-dann)**
+
+* **[Domain adaptive faster R-CNN for object detection in the wild](https://arxiv.org/abs/1803.03243)**, Y. Chen et al., CVPR 2018
+<br/>
+
+
+## Utility
+* **[Imgaug: python-based data augmentation library](https://github.com/aleju/imgaug)**
+<br/>
+
+
+## RNN
+* **[Understanding LSTM networks (by Colah)](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)**
+* **[LSTM (in Korean)](https://youtu.be/bX6GLbpw-A4)**
+<br/>
+
+
+## GAN
+* [BEGAN: Boundary Equilibrium Generative Adversarial Networks](https://github.com/YBIGTA/Deep_learning/blob/master/GAN/2017-09-23-BEGAN-review.markdown)
+* [All about the GANs](https://hollobit.github.io/All-About-the-GAN/)
+* [GAN Lab - Play with GANs in your browser!](https://poloclub.github.io/ganlab/)
+* [GAN을 이용한 Image to Image Translation: Pix2Pix, CycleGAN, DiscoGAN](https://taeoh-kim.github.io/blog/gan%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-image-to-image-translation-pix2pix-cyclegan-discogan/)
+<br/>
+
+
+## Reinforcement Learning
+* [Reinforcement Learning: a comprehensive introduction [Part 0]](https://www.lpalmieri.com/posts/rl-introduction-00/)
+<br/>
+
+
+## Personal
+* [Hwalsuk Lee (in Naver)](https://github.com/hwalsuklee)
+* [Taehoon Kim (in OpenAI)](https://carpedm20.github.io/)
+* [Yunjey Choi](https://github.com/yunjey/StarGAN)
+* [Sanja Fidler](https://www.cs.utoronto.ca/~fidler/)
+* [Raquel Urtasun](http://www.cs.toronto.edu/~urtasun/)
+* [Shenlong Wang](http://www.cs.toronto.edu/~slwang/)
+<br/>
+
+
+## Videos
+* CVPR 2017 tutorial: deep learning for objects and scenes
+  - [Part 1](https://youtu.be/jHv37mKAhV4)
+  - [Part 2](https://youtu.be/pK6XAk95kUY)
+
+* [Unsupervised Pixel-Level Domain Adaptation With Generative Adversarial Networks](https://youtu.be/VhsTrWPvjcA)
+
+* [Tutorial on Generative adversarial networks - Domain Adversarial Learning](https://youtu.be/uUUvieVxCMs)
+
+* [Tutorial on Generative adversarial networks - GANs as Learned Loss Functions](https://youtu.be/eHQglSbS1zM)
+
+* [Lesson 12: Deep Learning Part 2 2018 - Generative Adversarial Networks (GANs)](https://youtu.be/ondivPiwQho)
+
+* [CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/)
+  - [2017 Lecture Videos](https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv)
+  - [Schedule and Syllabus](http://cs231n.stanford.edu/2017/syllabus)
+  - [Course Notes](http://cs231n.github.io/)
+<br/>
+
+## Etc
+* [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
+
+* [Uber ATG](https://www.uber.com/info/atg/)
+<br/>
