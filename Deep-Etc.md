@@ -1,7 +1,3 @@
-
-
-
-
 ## Domain Adaptation
 * **[Unsupervised domain adaptation by backpropagation](https://arxiv.org/pdf/1409.7495.pdf)**, Y. Ganin et al., 2015
   - **H-divergence theory**: **[A theory of learning from different domains](http://www.alexkulesza.com/pubs/adapt_mlj10.pdf)**
@@ -10,11 +6,6 @@
     - **[Domain-adversarial neural network in tensorflow](https://github.com/pumpikano/tf-dann)**
 
 * **[Domain adaptive faster R-CNN for object detection in the wild](https://arxiv.org/abs/1803.03243)**, Y. Chen et al., CVPR 2018
-<br/>
-
-
-## Utility
-* **[Imgaug: python-based data augmentation library](https://github.com/aleju/imgaug)**
 <br/>
 
 
@@ -66,10 +57,14 @@
   - [Course Notes](http://cs231n.github.io/)
 <br/>
 
+## Utility
+* **[Imgaug: python-based data augmentation library](https://github.com/aleju/imgaug)**
+<br/>
+
 ## Etc
 * [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
 
-* [Lunit Tech blog (in Korean)](https://blog.lunit.io/)
+* [Lunit tech blog (in Korean)](https://blog.lunit.io/)
 
 * [Uber ATG](https://www.uber.com/info/atg/)
 <br/>
