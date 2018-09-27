@@ -1,7 +1,9 @@
 ***
-[[Deep Learning - General]]
-[[Deep Learning - OD, SEG]]
-[[Deep Learning - Etc]]
+[[Deep, General]]
+
+[[Deep, OD, SEG]]
+
+[[Deep, Etc]]
 ***
 [[3D Point Cloud with Deep]]
 ***
