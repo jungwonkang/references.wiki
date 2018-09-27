@@ -6,6 +6,8 @@
     - **[Domain-adversarial neural network in tensorflow](https://github.com/pumpikano/tf-dann)**
 
 * **[Domain adaptive faster R-CNN for object detection in the wild](https://arxiv.org/abs/1803.03243)**, Y. Chen et al., CVPR 2018
+
+* **[Adversarial discriminative domain adaptation](https://arxiv.org/abs/1702.05464)**
 <br/>
 
 
