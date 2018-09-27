@@ -69,5 +69,7 @@
 ## Etc
 * [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
 
+* [Lunit Tech blog (in Korean)](https://blog.lunit.io/)
+
 * [Uber ATG](https://www.uber.com/info/atg/)
 <br/>
