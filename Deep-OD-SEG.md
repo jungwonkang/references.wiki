@@ -64,6 +64,7 @@ https://zsc.github.io/megvii-pku-dl-course/slides/Lecture6(Object%20Detection).p
 * **[Fusing bird view LIDAR point cloud and front view camera image for deep object detection](https://arxiv.org/abs/1711.06703)**, Z. Wang et al., 2018
 * **[Squeezeseg: convolutional neural nets with recurrent CRF for real-time road-object segmentation from 3d lidar point cloud](https://arxiv.org/pdf/1710.07368.pdf)**, B. Wu et al., 2017
   - https://github.com/BichenWuUCB/SqueezeSeg
+<br/>
 
 
 ## 2D Segmentation (Image pixel-wise segmentation)
