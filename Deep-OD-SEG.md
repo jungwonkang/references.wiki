@@ -17,7 +17,7 @@
   - DenseBox, 2015, https://arxiv.org/abs/1509.04874
   - YOLO, 2015, https://arxiv.org/abs/1506.02640
   - UnitBox, 2016, https://arxiv.org/abs/1608.01471
-  - EAST, 2017, https://arxiv.org/abs/1704.03155
+  - EAST, 2017, https://arxiv.org/abs/1704.03155, https://github.com/argman/EAST
   - SFace, 2018, https://arxiv.org/abs/1804.06559
 
 ### 1st stage methods with anchors
@@ -47,6 +47,9 @@
   - https://github.com/smallcorgi/3D-Deepbox
 * **3DVP**: **[Data-driven 3d voxel patterns for object category recognition](http://cvgl.stanford.edu/papers/xiang_cvpr15_3dvp.pdf)**, Y. Xiang et al., CVPR 2015
 
+### Etc
+* **[Traffic-sign detection and classification in the wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)**, Z. Zhu et al, CVPR 2016
+
 ### Slide
 https://zsc.github.io/megvii-pku-dl-course/slides/Lecture6(Object%20Detection).pdf
 <br/>
@@ -61,14 +64,6 @@ https://zsc.github.io/megvii-pku-dl-course/slides/Lecture6(Object%20Detection).p
 * **[Fusing bird view LIDAR point cloud and front view camera image for deep object detection](https://arxiv.org/abs/1711.06703)**, Z. Wang et al., 2018
 * **[Squeezeseg: convolutional neural nets with recurrent CRF for real-time road-object segmentation from 3d lidar point cloud](https://arxiv.org/pdf/1710.07368.pdf)**, B. Wu et al., 2017
   - https://github.com/BichenWuUCB/SqueezeSeg
-
-
-
-
-### Etc
-* **[Traffic-sign detection and classification in the wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)**, Z. Zhu et al, CVPR 2016
-* **[EAST: an efficient and accurate scene text detector](https://github.com/argman/EAST)**
-<br/>
 
 
 ## 2D Segmentation (Image pixel-wise segmentation)
