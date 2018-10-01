@@ -49,9 +49,10 @@
 
 ### Etc
 * **[Traffic-sign detection and classification in the wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)**, Z. Zhu et al, CVPR 2016
+* **[이미지 Detection 문제와 딥러닝: YOLOv2로 얼굴인식하기(in Korean)](http://research.sualab.com/machine-learning/computer-vision/2018/05/14/image-detection-deep-learning.html)**
 
 ### Slide
-https://zsc.github.io/megvii-pku-dl-course/slides/Lecture6(Object%20Detection).pdf
+* https://zsc.github.io/megvii-pku-dl-course/slides/Lecture6(Object%20Detection).pdf
 <br/>
 <br/>
 
