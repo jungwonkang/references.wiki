@@ -28,6 +28,7 @@
 * [All about the GANs](https://hollobit.github.io/All-About-the-GAN/)
 * [GAN Lab - Play with GANs in your browser!](https://poloclub.github.io/ganlab/)
 * [GAN을 이용한 Image to Image Translation: Pix2Pix, CycleGAN, DiscoGAN](https://taeoh-kim.github.io/blog/gan%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-image-to-image-translation-pix2pix-cyclegan-discogan/)
+* [Curated list of awesome GAN applications and demo](https://github.com/nashory/gans-awesome-applications)
 <br/>
 
 
