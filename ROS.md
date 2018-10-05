@@ -5,3 +5,5 @@
 * [The Construct](https://www.youtube.com/channel/UCt6Lag-vv25fTX3e11mVY1Q/videos)
 
 * [ROS courses](http://wiki.ros.org/Courses)
+
+* [Programming for Robotics (ROS) (ETH)](https://www.youtube.com/playlist?list=PLE-BQwvVGf8HOvwXPgtDfWoxd4Cc6ghiP)
