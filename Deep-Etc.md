@@ -81,9 +81,6 @@
 * **[Imgaug: python-based data augmentation library](https://github.com/aleju/imgaug)**
 <br/>
 
-## 
-* 
-
 ## Etc
 * [Awesome TensorFlow](https://github.com/jtoy/awesome-tensorflow)
 
