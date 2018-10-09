@@ -11,6 +11,13 @@
 <br/>
 
 
+## Adversarial
+* [Attacking Machine Learning with Adversarial Examples](https://blog.openai.com/adversarial-example-research/)
+
+* [Adversarial Attacks and Defences for Convolutional Neural Networks](https://medium.com/onfido-tech/adversarial-attacks-and-defences-for-convolutional-neural-networks-66915ece52e7)
+<br/>
+
+
 ## GCN(Graph Convolutional Network)
 * [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
 <br/>
@@ -74,8 +81,13 @@
 * **[Imgaug: python-based data augmentation library](https://github.com/aleju/imgaug)**
 <br/>
 
+## 
+* 
+
 ## Etc
+* [Awesome TensorFlow](https://github.com/jtoy/awesome-tensorflow)
+
 * [Lunit tech blog (in Korean)](https://blog.lunit.io/)
 
-* https://blog.openai.com/adversarial-example-research/
+* https://blog.openai.com/
 <br/>
