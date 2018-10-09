@@ -92,4 +92,6 @@
 * https://blog.openai.com/
 
 * [Variational AutoEncoder](https://github.com/jungwonkang/references/wiki/Deep-Etc/_edit)
+
+* [Mathematics for Machine Learning](https://mml-book.github.io/)
 <br/>
