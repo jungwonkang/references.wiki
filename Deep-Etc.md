@@ -20,6 +20,9 @@
 
 ## GCN(Graph Convolutional Network)
 * [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
+
+* https://tkipf.github.io/graph-convolutional-networks/
+  - http://deeploria.gforge.inria.fr/thomasTalk.pdf
 <br/>
 
 
