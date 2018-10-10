@@ -34,7 +34,7 @@
 
 
 ## GAN
-- [Generative Models (Open AI)](https://blog.openai.com/generative-models/)
+* [Generative Models (Open AI)](https://blog.openai.com/generative-models/)
 * [BEGAN: Boundary Equilibrium Generative Adversarial Networks](https://github.com/YBIGTA/Deep_learning/blob/master/GAN/2017-09-23-BEGAN-review.markdown)
 * [All about the GANs](https://hollobit.github.io/All-About-the-GAN/)
 * [GAN Lab - Play with GANs in your browser!](https://poloclub.github.io/ganlab/)
