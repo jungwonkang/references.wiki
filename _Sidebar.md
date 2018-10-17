@@ -9,6 +9,8 @@
 ***
 [[Robotics]]
 
+[[Robotics-Etc]]
+
 [[ROS]]
 ***
 [[Deep SLAM]]
