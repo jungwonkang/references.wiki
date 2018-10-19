@@ -59,7 +59,8 @@
 * [Yunjey Choi](https://github.com/yunjey/StarGAN)
 * [Sanja Fidler](https://www.cs.utoronto.ca/~fidler/)
 * [Raquel Urtasun](http://www.cs.toronto.edu/~urtasun/)
-* [Shenlong Wang](http://www.cs.toronto.edu/~slwang/)
+  - [Shenlong Wang](http://www.cs.toronto.edu/~slwang/)
+  - [Bin Yang](http://www.cs.toronto.edu/~byang/)
 
 **Group**
 * [Uber ATG](https://www.uber.com/info/atg/)
