@@ -99,4 +99,8 @@
 
 * **[A graph-CNN for 3D point cloud classification](http://mirlab.org/conference_papers/International_Conference/ICASSP%202018/pdfs/0006279.pdf)**, Y. Zhang et al., ICASSP, 2018
   - https://github.com/maggie0106/Graph-CNN-in-3D-Point-Cloud-Classification
+
+* **[Deep Semantic Classification for 3D LiDAR Data](http://ais.informatik.uni-freiburg.de/publications/papers/dewan17iros.pdf)**
+
+* **[Efficient Convolutions for Real-Time Semantic Segmentation of 3D Point Clouds](http://www.cs.toronto.edu/~wenjie/papers/3dv18.pdf)**
 <br/>
