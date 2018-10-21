@@ -65,6 +65,8 @@
 * **[Fusing bird view LIDAR point cloud and front view camera image for deep object detection](https://arxiv.org/abs/1711.06703)**, Z. Wang et al., 2018
 * **[Squeezeseg: convolutional neural nets with recurrent CRF for real-time road-object segmentation from 3d lidar point cloud](https://arxiv.org/pdf/1710.07368.pdf)**, B. Wu et al., 2017
   - https://github.com/BichenWuUCB/SqueezeSeg
+* **[HDNET: Exploiting HD Maps for 3D Object Detection]**
+* **[PIXOR: Real-time 3D Object Detection from Point Clouds](http://openaccess.thecvf.com/content_cvpr_2018/papers/Yang_PIXOR_Real-Time_3D_CVPR_2018_paper.pdf)**
 <br/>
 
 
