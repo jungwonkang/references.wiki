@@ -21,8 +21,16 @@
 ## GCN(Graph Convolutional Network)
 * [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
 
-* https://tkipf.github.io/graph-convolutional-networks/
-  - http://deeploria.gforge.inria.fr/thomasTalk.pdf
+* **Thomas Kipf (in Max Welling group)**
+  - https://tkipf.github.io/graph-convolutional-networks/
+  - http://tkipf.github.io/misc/SlidesCambridge.pdf (52 pages)
+  - http://deeploria.gforge.inria.fr/thomasTalk.pdf (100 pages)
+
+* ** GNN review (Google deepmind)**
+  - https://arxiv.org/abs/1806.01261
+
+* **Graph neural networks: Variations and applications**
+  - https://youtu.be/cWIeTMklzNg
 <br/>
 
 
@@ -100,4 +108,6 @@
 * [Variational AutoEncoder](https://github.com/jungwonkang/references/wiki/Deep-Etc/_edit)
 
 * [Mathematics for Machine Learning](https://mml-book.github.io/)
+
+* [Machine Learning Yearning (in Korean)](https://github.com/deep-diver/Machine-Learning-Yearning-Korean-Translation/blob/master/README.md?fbclid=IwAR3wsrP9gBiBpuoeRvy2dooMF2H3VDR8wFnBrIJU9pGsAFml48zuwq3I2Bs)
 <br/>
