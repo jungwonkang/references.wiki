@@ -106,7 +106,7 @@
 
 * https://blog.openai.com/
 
-* [Variational AutoEncoder]
+* Variational AutoEncoder
 
 * [Mathematics for Machine Learning](https://mml-book.github.io/)
 
