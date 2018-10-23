@@ -26,7 +26,7 @@
   - http://tkipf.github.io/misc/SlidesCambridge.pdf (52 pages)
   - http://deeploria.gforge.inria.fr/thomasTalk.pdf (100 pages)
 
-* ** GNN review (Google deepmind)**
+* **GNN review (Google deepmind)**
   - https://arxiv.org/abs/1806.01261
 
 * **Graph neural networks: Variations and applications**
