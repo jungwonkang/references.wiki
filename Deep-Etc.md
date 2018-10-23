@@ -62,6 +62,7 @@
 
 ## Personal and Group
 **Personal**
+* [Sung Kim](https://hunkim.github.io/ml/)
 * [Hwalsuk Lee (in Naver)](https://github.com/hwalsuklee)
 * [Taehoon Kim (in OpenAI)](https://carpedm20.github.io/)
 * [Yunjey Choi](https://github.com/yunjey/StarGAN)
