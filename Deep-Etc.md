@@ -57,6 +57,8 @@
 
 ## Reinforcement Learning
 * [Reinforcement Learning: a comprehensive introduction [Part 0]](https://www.lpalmieri.com/posts/rl-introduction-00/)
+* [What is reinforcement learning? The complete guide](https://deepsense.ai/what-is-reinforcement-learning-the-complete-guide/)
+* [Demystifying Deep Reinforcement Learning](https://neuro.cs.ut.ee/demystifying-deep-reinforcement-learning/)
 <br/>
 
 
