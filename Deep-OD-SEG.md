@@ -68,6 +68,7 @@
 * **HDNET: Exploiting HD Maps for 3D Object Detection**
 * **[PIXOR: Real-time 3D Object Detection from Point Clouds](http://openaccess.thecvf.com/content_cvpr_2018/papers/Yang_PIXOR_Real-Time_3D_CVPR_2018_paper.pdf)**
 * **Vote3deep: fast object detection in 3d point clouds using efficient convolutional neural networks**
+* **[Complex-YOLO: Real-time 3D Object Detection on Point Clouds](https://arxiv.org/pdf/1803.06199.pdf)**
 <br/>
 
 
