@@ -116,6 +116,8 @@
 
 
 ## Etc
+* https://www.edureka.co/blog/
+
 * [Object Detection Tutorial in TensorFlow: Real-Time Object Detection](https://www.edureka.co/blog/tensorflow-object-detection-tutorial/?fbclid=IwAR2TTDbn8GqQzAJi5DWMqcU5v6SsOOrbTYszrCGH64ZbxggrhkF7RaKIiVo)
 
 * [Machine Learning and Probability (in Korean)](https://devkihyun.github.io/study/Machine-learining-and-Probability/?fbclid=IwAR2s8j_0K5r111GW2OLhL4Mxwz8PFhQGx-OlLqhVVYB9SDzkNzgiVe-i-JI)
