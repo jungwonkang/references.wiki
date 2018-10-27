@@ -52,6 +52,7 @@
   - [BigGAN: A New State of the Art in Image Synthesis](https://medium.com/syncedreview/biggan-a-new-state-of-the-art-in-image-synthesis-cf2ec5694024)
 * [VDB(Variational Discriminator Bottleneck)/VAIL(Variation Adversarial Imitation Learning)]
   - [Variational Discriminator Bottleneck: Improving Imitation Learning, Inverse RL, and GANs by Constraining Information Flow](https://arxiv.org/abs/1810.00821)
+* [Progressive Growing of GANs for Improved Quality, Stability, and Variation](https://github.com/tkarras/progressive_growing_of_gans?fbclid=IwAR1iU0We7OPflbaCuk6dxQFLgv7Kuc15gvlvfDgH_vC3mn8PCwLlBIC8AE0)
 <br/>
 
 
