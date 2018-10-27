@@ -5,7 +5,7 @@
 
 [[Deep-Etc]]
 
-[[Python]]
+[[Deep Software]]
 ***
 [[3D Point Cloud with Deep]]
 ***
