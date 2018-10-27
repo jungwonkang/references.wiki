@@ -1,1 +1,6 @@
-.
+## Python
+* [Ways for visualizing data (in Korean)](https://zzsza.github.io/development/2018/08/24/data-visualization-in-python/?fbclid=IwAR251y_0H04Be0QhUOsHmsw4grSEYMClDemwqcT1NdgKcChyO43sGuPzRcc)
+
+## Tensorflow
+* [Simple function module with Tensorflow C API](https://github.com/gellston/OpenCodeModule?fbclid=IwAR2_TY56n7J7nUpLlhiE9wfDnVDkHYwCN4b9oi5U0I0kWt8g-dGqVhLaCQ4)
+
