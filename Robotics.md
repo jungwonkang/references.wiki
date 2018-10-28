@@ -178,6 +178,8 @@
 * **Survey on computer vision for UAVs: current developments and trends**
 
 * **[Unmanned aerial vehicles: a survey on civil applications and key research challenges](https://arxiv.org/pdf/1805.00881.pdf)**
+
+* [Autonomous-Driving - SLAM](https://github.com/KarthickPN/Autonomous-Driving-SLAM?fbclid=IwAR1AfwlcgvykYkFoca_ZXt6_O2LN2VWD7sPCSa1pkETzjbkA_SWffEH9KBY)
 <br/>
 
 
