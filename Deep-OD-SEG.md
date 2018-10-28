@@ -48,6 +48,10 @@
 * **3DVP**: **[Data-driven 3d voxel patterns for object category recognition](http://cvgl.stanford.edu/papers/xiang_cvpr15_3dvp.pdf)**, Y. Xiang et al., CVPR 2015
 
 ### Etc
+* [Tutorials of object detection using deep learning](https://hoya012.github.io/?fbclid=IwAR195hKkUBDQMZroXy0vRrCGgoaC1d6xqSgpc4XxntFO9yuYvCibYUc8p-g)
+
+* [A paper list of object detection using deep learning](https://github.com/hoya012/deep_learning_object_detection?fbclid=IwAR1FvV0namtaZkzTtTU_bVkqXgZqGy4zOcm9yNBSYAGmtYCPw6sfNKcK9hw)
+
 * **[Traffic-sign detection and classification in the wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)**, Z. Zhu et al, CVPR 2016
 * **[이미지 Detection 문제와 딥러닝: YOLOv2로 얼굴인식하기(in Korean)](http://research.sualab.com/machine-learning/computer-vision/2018/05/14/image-detection-deep-learning.html)**
 
@@ -77,6 +81,8 @@
 ## 2D Segmentation (Image pixel-wise segmentation)
 
 * **[A review on deep learning techniques applied to semantic segmentation](https://arxiv.org/pdf/1704.06857.pdf)**, A. Garcia-Garcia et al., 2017
+
+* [Fast, modular reference implementation of Instance Segmentation and Object Detection algorithms in PyTorch](https://github.com/facebookresearch/maskrcnn-benchmark?fbclid=IwAR2dM6OPdNsbJBpXdZjMmI_bHf8nlg-KRJj5nti_poft3rGklM7Xb32V-rU)
 <br/>
 
 
