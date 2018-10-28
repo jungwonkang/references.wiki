@@ -205,6 +205,7 @@
   - **[Rotating objects using quaternions](https://www.gamasutra.com/view/feature/131686/rotating_objects_using_quaternions.php)**
   - **[Tutorial: rotations](http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-17-quaternions/)**
   - **A tutorial on Euler angles and quaternions**
+  - [Quaternions and 3d rotation, explained interactively](https://youtu.be/zjMuIxRvygQ)
 * **Continuous-time SLAM**
 * **NED (North-East Down), ENU (East-North Up)**
 * **FRD (Front Right Down), FLU (Front Left Up)**
