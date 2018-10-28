@@ -117,6 +117,8 @@
 
 
 ## Etc
+* [Matrix Calculus You Need For Deep Learning](http://explained.ai/matrix-calculus/index.html?fbclid=IwAR31gkABvEWoCpJdkeQAakRAw1XcSaxhi2bzh-87EHx_k49cGtZXk8Rr8tI)
+
 * [Conditional Variational AutoEncoder on the MNIST data set using the PyTroch](https://github.com/lyeoni/pytorch-mnist-CVAE?fbclid=IwAR3EOZXL8dEp26fdLkyRqvv3qzkFG4o42OxrbmVkao0w9SbD0ZmMEd-L9MU)
 
 * https://www.edureka.co/blog/
