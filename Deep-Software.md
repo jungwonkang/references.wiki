@@ -7,6 +7,10 @@
   - Slides: http://bit.ly/PyTorchZeroAll 
   - Videos: http://bit.ly/PyTorchVideo
 
+* [PyTorch Tutorial for Deep Learning Researchers (by Yunjey Choi)](https://github.com/yunjey/pytorch-tutorial)
+
+* [PyTorch FastCampus (by Gunho Choi)](https://github.com/GunhoChoi/PyTorch-FastCampus)
+
 ## Tensorflow
 * [Simple function module with Tensorflow C API](https://github.com/gellston/OpenCodeModule?fbclid=IwAR2_TY56n7J7nUpLlhiE9wfDnVDkHYwCN4b9oi5U0I0kWt8g-dGqVhLaCQ4)
 
