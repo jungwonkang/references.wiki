@@ -13,6 +13,10 @@
 
 * [Kind PyTorch Tutorial for beginners (by Gunho Choi)](https://github.com/GunhoChoi/Kind-PyTorch-Tutorial)
 
+* How to use dataloader
+  - [A detailed example of how to generate your data in parallel with PyTorch](https://stanford.edu/~shervine/blog/pytorch-how-to-generate-data-parallel#)
+
+
 ## Tensorflow
 * [Simple function module with Tensorflow C API](https://github.com/gellston/OpenCodeModule?fbclid=IwAR2_TY56n7J7nUpLlhiE9wfDnVDkHYwCN4b9oi5U0I0kWt8g-dGqVhLaCQ4)
 
