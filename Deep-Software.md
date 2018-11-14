@@ -7,6 +7,8 @@
   - Slides: http://bit.ly/PyTorchZeroAll 
   - Videos: http://bit.ly/PyTorchVideo
 
+* [Introduction to PyTorch Code Examples: An overview of training, models, loss functions and optimizers](https://cs230-stanford.github.io/pytorch-getting-started.html)
+
 * [PyTorch Tutorial for Deep Learning Researchers (by Yunjey Choi)](https://github.com/yunjey/pytorch-tutorial)
 
 * [PyTorch FastCampus (by Gunho Choi)](https://github.com/GunhoChoi/PyTorch-FastCampus)
