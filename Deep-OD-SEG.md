@@ -85,6 +85,10 @@
 * [Fast, modular reference implementation of Instance Segmentation and Object Detection algorithms in PyTorch](https://github.com/facebookresearch/maskrcnn-benchmark?fbclid=IwAR2dM6OPdNsbJBpXdZjMmI_bHf8nlg-KRJj5nti_poft3rGklM7Xb32V-rU)
 
 * [Pytorch implementation of brain tumor segmentation using U-Net, Pspnet and deeplab (by Joohyun lee)](https://github.com/JooHyun-Lee/BraTs)
+
+* [An overview of semantic image segmentation](https://www.jeremyjordan.me/semantic-segmentation/)
+
+* [Investigating Focal and Dice Loss for the Kaggle 2018 Data Science Bowl](https://becominghuman.ai/investigating-focal-and-dice-loss-for-the-kaggle-2018-data-science-bowl-65fb9af4f36c)
 <br/>
 
 
