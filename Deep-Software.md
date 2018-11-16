@@ -1,6 +1,9 @@
 ## Python
 * [Ways for visualizing data (in Korean)](https://zzsza.github.io/development/2018/08/24/data-visualization-in-python/?fbclid=IwAR251y_0H04Be0QhUOsHmsw4grSEYMClDemwqcT1NdgKcChyO43sGuPzRcc)
 
+* [Python 3 Module of the Week](https://pymotw.com/3/index.html#python-3-module-of-the-week)
+
+
 ## PyTorch
 * PyTorchZeroToAll (by HKUST Prof. Sunghun Kim)
   - Code: https://github.com/hunkim/PyTorchZeroToAll 
