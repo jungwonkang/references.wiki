@@ -23,6 +23,7 @@
 
 * How to use dataloader
   - [A detailed example of how to generate your data in parallel with PyTorch](https://stanford.edu/~shervine/blog/pytorch-how-to-generate-data-parallel#)
+  - [PyTorch Dataset and DataLoader](https://www.kaggle.com/pinocookie/pytorch-dataset-and-dataloader)
 
 
 ## Tensorflow
