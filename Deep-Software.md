@@ -5,7 +5,7 @@
 
 * [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/index.html)
 
-* [NumPy: creating and manipulating numerical data](http://www.scipy-lectures.org/intro/numpy/numpy.html)
+* [Scipy Lecture Notes](http://www.scipy-lectures.org/index.html)
 
 ## PyTorch
 * PyTorchZeroToAll (by HKUST Prof. Sunghun Kim)
