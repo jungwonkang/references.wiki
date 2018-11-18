@@ -3,6 +3,7 @@
 
 * [Python 3 Module of the Week](https://pymotw.com/3/index.html#python-3-module-of-the-week)
 
+* [NumPy: creating and manipulating numerical data](http://www.scipy-lectures.org/intro/numpy/numpy.html)
 
 ## PyTorch
 * PyTorchZeroToAll (by HKUST Prof. Sunghun Kim)
