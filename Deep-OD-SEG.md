@@ -3,6 +3,8 @@
 ### Survey/Benchmark
 * **[Speed/accuracy trade-offs for modern convolutional object detectors](https://arxiv.org/pdf/1611.10012.pdf)**, J. Huang, et al., CVPR 2017
 
+* **[Computer Vision for Autonomous Vehicles_Problems, Datasets and State-of-the-Art](https://arxiv.org/abs/1704.05519)**
+
 ### Yolo
 * **Yolo-v1**: **[You Only Look Once: unified, real-time object detection](https://arxiv.org/abs/1506.02640)**, J. Redmon et al., CVPR 2016
   - **[Bounding box object detectors: understanding YOLO](http://christopher5106.github.io/object/detectors/2017/08/10/bounding-box-object-detectors-understanding-yolo.html)**, C. Bourez.
