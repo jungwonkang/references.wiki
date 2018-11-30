@@ -21,6 +21,8 @@
 
 * [Kind PyTorch Tutorial for beginners (by Gunho Choi)](https://github.com/GunhoChoi/Kind-PyTorch-Tutorial)
 
+* [EPFL EE-559 - Deep Learning (Spring 2019)](https://fleuret.org/ee559/)
+
 * How to use dataloader
   - [A detailed example of how to generate your data in parallel with PyTorch](https://stanford.edu/~shervine/blog/pytorch-how-to-generate-data-parallel#)
   - [PyTorch Dataset and DataLoader](https://www.kaggle.com/pinocookie/pytorch-dataset-and-dataloader)
