@@ -77,7 +77,11 @@
 * **[Complex-YOLO: Real-time 3D Object Detection on Point Clouds](https://arxiv.org/pdf/1803.06199.pdf)**
 
 * **[MaskFusion: Real-Time Recognition, Tracking and Reconstruction of Multiple Moving Objects](http://visual.cs.ucl.ac.uk/pubs/maskfusion/?fbclid=IwAR024c_fnI1nhCQCZ34WKYV7YECDYRSVlQrEelycrUj9TSFiLRdudxmyFbg)**
+
+* **[PointSeg: Real-Time Semantic Segmentation Based on 3D LiDAR Point Cloud](https://arxiv.org/pdf/1807.06288.pdf)**
 <br/>
+
+
 
 
 ## 2D Segmentation (Image pixel-wise segmentation)
