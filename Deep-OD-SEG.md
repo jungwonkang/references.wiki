@@ -100,6 +100,8 @@
 
 ## 3D Segmentation (Point cloud segmentation)
 
+* [3D Machine Learning](https://github.com/timzhang642/3D-Machine-Learning)
+
 * **[Semantic3D.net: A new large-scale point cloud classification benchmark](https://arxiv.org/abs/1704.03847)**, T. Hackel et al., 2017
   - **[Large-scale point cloud classification benchmark](http://www.semantic3d.net/)**
   - https://github.com/nsavinov/semantic3dnet
