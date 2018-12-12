@@ -12,6 +12,6 @@
 ## Etc
 - https://www.ptgrey.com/KB/10694
 - http://www.mogi.bme.hu/TAMOP/jarmurendszerek_iranyitasa_angol/ch03.html
-
+- https://velodynelidar.com/newsroom/category/blog/automotive/
 
 
