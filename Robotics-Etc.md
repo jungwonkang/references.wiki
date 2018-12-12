@@ -15,6 +15,8 @@
 - https://velodynelidar.com/newsroom/category/blog/automotive/
 - https://spectrum.ieee.org/cars-that-think/transportation/sensors/velodyne-announces-a-solidstate-lidar
 - http://www.hizook.com/blog/2009/01/04/velodyne-hdl-64e-laser-rangefinder-lidar-pseudo-disassembled
+- http://beginnerflyer.com/build-a-drone/
+
 
 
 
