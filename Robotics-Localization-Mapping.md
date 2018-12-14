@@ -109,10 +109,6 @@
   - Large-Scale Direct SLAM with Stereo Cameras (IROS 2015)
 <br/>
 
-## Implementation
-* [GSLAM: A General Simultaneous Localization and Mapping Framework](https://github.com/zdzhaoyong/GSLAM)
-<br/>
-
 ## SLAM with Deep Learning
 * [DynaSLAM: tracking, mapping and inpainting in dynamic scenes (RA-L 2018)](https://arxiv.org/abs/1806.05620)
   - https://youtu.be/EabI_goFmQs
@@ -120,4 +116,8 @@
 * [Fusion++: volumetric object-level SLAM](https://arxiv.org/abs/1808.08378)
 
 * [Learning monocular visual odometry with dense 3D mapping from dense 3D flow](https://arxiv.org/abs/1803.02286?fbclid=IwAR1yuBYYXESruGTgYAGGTK7M-qcwJAmmbHDdPmog4G1iOlyOxVYPHzYoj9I)
+<br/>
 
+## Implementation
+* [GSLAM: A general simultaneous localization and mapping framework](https://github.com/zdzhaoyong/GSLAM)
+<br/>
