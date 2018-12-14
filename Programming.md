@@ -31,6 +31,8 @@
 ## Tensorflow
 * [Simple function module with Tensorflow C API](https://github.com/gellston/OpenCodeModule?fbclid=IwAR2_TY56n7J7nUpLlhiE9wfDnVDkHYwCN4b9oi5U0I0kWt8g-dGqVhLaCQ4)
 
+* [Awesome TensorFlow](https://github.com/jtoy/awesome-tensorflow)
+
 
 ## ROS
 * [[ROS Tutorials] TensorFlow Image Recognition in 5 Steps with ROS Development Studio](https://youtu.be/AlGnUl1QFac)
