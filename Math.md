@@ -6,7 +6,7 @@
 
 * [Introduction to applied linear algebra](https://web.stanford.edu/~boyd/vmls/?fbclid=IwAR0CTLLqSpONG4rU29ZHJpOWZtYdXYISdNLU6kbZ-rKga5dxUa5mBgNjYA4)
 
-*[StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer)
+* [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer)
   - [StatQuest: probability vs likelihood](https://youtu.be/pYxNSUDSFH4)
   - [StatQuest: maximum likelihood](https://youtu.be/XepXtl9YKwc)
 
