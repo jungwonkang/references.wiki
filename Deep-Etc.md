@@ -105,9 +105,11 @@
 
 * https://blog.openai.com/
 
-* [Variational AutoEncoder](https://youtu.be/uaaqyVS9-rM)
+* [Variational autoEncoder](https://youtu.be/uaaqyVS9-rM)
 
 * [Machine Learning Yearning (in Korean)](https://github.com/deep-diver/Machine-Learning-Yearning-Korean-Translation/blob/master/README.md?fbclid=IwAR3wsrP9gBiBpuoeRvy2dooMF2H3VDR8wFnBrIJU9pGsAFml48zuwq3I2Bs)
 
 * [The 50 Best Public Datasets for Machine Learning](https://medium.com/datadriveninvestor/the-50-best-public-datasets-for-machine-learning-d80e9f030279?fbclid=IwAR0QYylY-wGwTBv8G00KxdTZF9h-Bx22ifjpzO7IaZdjpPXmotca4ui-Dok)
+
+* [초짜 대학원생의 입장에서 이해하는 Auto-Encoding Variational Bayes (VAE)](http://jaejunyoo.blogspot.com/2017/04/auto-encoding-variational-bayes-vae-1.html)
 <br/>
