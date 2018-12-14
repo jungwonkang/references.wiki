@@ -6,6 +6,10 @@
 * **[SLAMBench2: multi-objective head-to-head benchmarking for visual SLAM](https://arxiv.org/abs/1808.06820)**
   - https://github.com/pamela-project/slambench2
 
+* Survey on computer vision for UAVs: current developments and trends
+<br/>
+
+
 ## SLAM backend
 ### Filtering and smoothing
 * Real-time monocular SLAM: why filter?
