@@ -113,7 +113,7 @@
 * [GSLAM: A General Simultaneous Localization and Mapping Framework](https://github.com/zdzhaoyong/GSLAM)
 <br/>
 
-## SLAM with 
+## SLAM with Deep Learning
 * [DynaSLAM: tracking, mapping and inpainting in dynamic scenes (RA-L 2018)](https://arxiv.org/abs/1806.05620)
   - https://youtu.be/EabI_goFmQs
 
