@@ -1,11 +1,16 @@
 ## Python
 * [Ways for visualizing data (in Korean)](https://zzsza.github.io/development/2018/08/24/data-visualization-in-python/?fbclid=IwAR251y_0H04Be0QhUOsHmsw4grSEYMClDemwqcT1NdgKcChyO43sGuPzRcc)
 
-* [Python 3 Module of the Week](https://pymotw.com/3/index.html#python-3-module-of-the-week)
+* [Python 3 module of the week](https://pymotw.com/3/index.html#python-3-module-of-the-week)
 
-* [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/index.html)
+* [Python data science handbook](https://jakevdp.github.io/PythonDataScienceHandbook/index.html)
 
-* [Scipy Lecture Notes](http://www.scipy-lectures.org/index.html)
+* [Scipy lecture notes](http://www.scipy-lectures.org/index.html)
+
+## Python - Utility
+* [Imgaug: python-based data augmentation library](https://github.com/aleju/imgaug)
+<br/>
+
 
 ## PyTorch
 * PyTorchZeroToAll (by HKUST Prof. Sunghun Kim)
