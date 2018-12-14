@@ -1,9 +1,9 @@
 ## 2D Object Detection
 
 ### Survey/Benchmark
-* **[Speed/accuracy trade-offs for modern convolutional object detectors](https://arxiv.org/pdf/1611.10012.pdf)**, J. Huang, et al., CVPR 2017
+* [Speed/accuracy trade-offs for modern convolutional object detectors (CVPR 2017)](https://arxiv.org/pdf/1611.10012.pdf)
 
-* **[Computer Vision for Autonomous Vehicles_Problems, Datasets and State-of-the-Art](https://arxiv.org/abs/1704.05519)**
+* [Computer vision for autonomous vehicles: problems, datasets and state-of-the-art](https://arxiv.org/abs/1704.05519)
 
 ### [Articles from cv-tricks](https://cv-tricks.com/)
 * [ResNet, AlexNet, VGGNet, Inception: Understanding various architectures of Convolutional Networks](https://cv-tricks.com/cnn/understand-resnet-alexnet-vgg-inception/)
