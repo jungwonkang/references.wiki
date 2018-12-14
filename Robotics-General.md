@@ -13,3 +13,20 @@
 
 * [**A tutorial on SE3 transformation parameterizations and on-manifold optimization**](http://ingmec.ual.es/~jlblanco/papers/jlblanco2010geometry3D_techrep.pdf)
 <br/>
+
+## Keywords
+* **IMU preintegration**
+* **Lie groups, Lie algebra, Lie vector**
+  - https://blog.naver.com/jkcha76/221297082940
+  - https://www.slideshare.net/TerryTaewoongUm/lie-group-for-robot-mechanics
+* **[SO(3), SE(3)](http://jinyongjeong.github.io/2016/06/07/se3_so3_transformation/)**
+* **Quaternion**
+  - **[Understanding quaternions](http://www.chrobotics.com/library/understanding-quaternions)**
+  - **[Rotating objects using quaternions](https://www.gamasutra.com/view/feature/131686/rotating_objects_using_quaternions.php)**
+  - **[Tutorial: rotations](http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-17-quaternions/)**
+  - **A tutorial on Euler angles and quaternions**
+  - [Quaternions and 3d rotation, explained interactively](https://youtu.be/zjMuIxRvygQ)
+* **Continuous-time SLAM**
+* **NED (North-East Down), ENU (East-North Up)**
+* **FRD (Front Right Down), FLU (Front Left Up)**
+<br/>
