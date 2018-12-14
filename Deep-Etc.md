@@ -26,18 +26,16 @@
   - http://tkipf.github.io/misc/SlidesCambridge.pdf (52 pages)
   - http://deeploria.gforge.inria.fr/thomasTalk.pdf (100 pages)
 
-* **GNN review (Google deepmind)**
-  - https://arxiv.org/abs/1806.01261
+* [GNN review (Google deepmind)](https://arxiv.org/abs/1806.01261)
 
-* **Graph neural networks: Variations and applications**
-  - https://youtu.be/cWIeTMklzNg
+* [Graph neural networks: variations and applications](https://youtu.be/cWIeTMklzNg)
 <br/>
 
 
 ## RNN
-* **[Understanding LSTM networks (by Colah)](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)**
-* **[LSTM (in Korean)](https://youtu.be/bX6GLbpw-A4)**
-* **[Illustrated Guide to LSTM’s and GRU’s: A step by step explanation](https://towardsdatascience.com/illustrated-guide-to-lstms-and-gru-s-a-step-by-step-explanation-44e9eb85bf21)**
+* [Understanding LSTM networks (by Colah)](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+* [LSTM (in Korean)](https://youtu.be/bX6GLbpw-A4)
+* [Illustrated Guide to LSTM’s and GRU’s: A step by step explanation](https://towardsdatascience.com/illustrated-guide-to-lstms-and-gru-s-a-step-by-step-explanation-44e9eb85bf21)
 <br/>
 
 
