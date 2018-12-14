@@ -4,4 +4,6 @@
 
 * [Mathematics for machine learning](https://mml-book.github.io/)
 
+* [Introduction to applied linear algebra](https://web.stanford.edu/~boyd/vmls/?fbclid=IwAR0CTLLqSpONG4rU29ZHJpOWZtYdXYISdNLU6kbZ-rKga5dxUa5mBgNjYA4)
+
 
