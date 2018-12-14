@@ -19,4 +19,6 @@
 * [Uncertainty-aware receding horizon exploration and mapping using aerial robots](https://youtu.be/iveNtQyUut4)
 
 * [Autonomous quadrotor 3D mapping and exploration using exact occupancy probabilities](https://youtu.be/I_1rXV2XRqk)
+
+* [Short-term UAV path-planning with monocular-inertial SLAM in the loop (ICRA 2017)](https://youtu.be/Izn_vVb_M-E)
 <br/>
