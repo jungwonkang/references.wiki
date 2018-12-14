@@ -96,31 +96,28 @@
   - http://www.frc.ri.cmu.edu/~jizhang03/
   - http://wiki.ros.org/loam_velodyne
   - https://github.com/daobilige-su/loam_velodyne
+<br/>
 
-### Visual SLAM
+## Visual SLAM
 
-* **ORB-SLAM**
-  - http://webdiis.unizar.es/~raulmur/orbslam/
-  - **ORB-SLAM: a versatile and accurate monocular SLAM system**, 2015
-  - **ORB-SLAM2: an Open-Source SLAM System for Monocular, Stereo and RGB-D Cameras**, 2017
+* [ORB-SLAM](http://webdiis.unizar.es/~raulmur/orbslam/)
+  - ORB-SLAM: a versatile and accurate monocular SLAM system (2015)
+  - ORB-SLAM2: an Open-Source SLAM System for Monocular, Stereo and RGB-D Cameras (2017)
 
-* **LSD-SLAM**
-  - https://vision.in.tum.de/research/vslam/lsdslam
-  - **LSD-SLAM: large-scale direct monocular SLAM**, ECCV 2014
-  - **Large-Scale Direct SLAM with Stereo Cameras**, IROS 2015
+* [LSD-SLAM](https://vision.in.tum.de/research/vslam/lsdslam)
+  - LSD-SLAM: large-scale direct monocular SLAM (ECCV 2014)
+  - Large-Scale Direct SLAM with Stereo Cameras (IROS 2015)
 <br/>
 
 ## Implementation
 * [GSLAM: A General Simultaneous Localization and Mapping Framework](https://github.com/zdzhaoyong/GSLAM)
 <br/>
 
-## Deep SLAM
-* B. Bescos et al., [DynaSLAM: tracking, mapping and inpainting in dynamic scenes](https://arxiv.org/abs/1806.05620), RA-L 2018
+## SLAM with 
+* [DynaSLAM: tracking, mapping and inpainting in dynamic scenes (RA-L 2018)](https://arxiv.org/abs/1806.05620)
   - https://youtu.be/EabI_goFmQs
 
-* McCormac et al., [Fusion++: volumetric object-level SLAM](https://arxiv.org/abs/1808.08378)
+* [Fusion++: volumetric object-level SLAM](https://arxiv.org/abs/1808.08378)
 
 * [Learning monocular visual odometry with dense 3D mapping from dense 3D flow](https://arxiv.org/abs/1803.02286?fbclid=IwAR1yuBYYXESruGTgYAGGTK7M-qcwJAmmbHDdPmog4G1iOlyOxVYPHzYoj9I)
-
-
 
