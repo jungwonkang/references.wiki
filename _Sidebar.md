@@ -1,19 +1,23 @@
 ***
+[[Programming]]
+
+[[Math]]
+***
 [[Deep-General]]
 
-[[Deep-OD-SEG]]
+[[Deep-OD-SEG-2D]]
+
+[[Deep-OD-SEG-3D]]
 
 [[Deep-Etc]]
+***
+[[Robotics-General]]
 
-[[Deep Software]]
-***
-[[3D Point Cloud with Deep]]
-***
-[[Robotics]]
+[[Robotics-Electronics]]
+
+[[Robotics-Localization/Mapping]]
+
+[[Robotics-Navigation]]
 
 [[Robotics-Etc]]
-
-[[ROS]]
-***
-[[Deep SLAM]]
 ***
