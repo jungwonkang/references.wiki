@@ -60,4 +60,6 @@
 
 * [Programming for robotics (ROS) (ETH)](https://www.youtube.com/playlist?list=PLE-BQwvVGf8HOvwXPgtDfWoxd4Cc6ghiP)
 
+* [ROBOTIS OpenSourceTeam](https://www.youtube.com/channel/UCZhmmixKLLAZ2EejELXP4KQ/videos)
+
 
