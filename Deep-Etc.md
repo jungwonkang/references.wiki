@@ -16,7 +16,7 @@
 
 * [Adversarial Attacks and Defences for Convolutional Neural Networks](https://medium.com/onfido-tech/adversarial-attacks-and-defences-for-convolutional-neural-networks-66915ece52e7)
 <br/>
-aa
+
 
 ## GCN(Graph Convolutional Network)
 * [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
