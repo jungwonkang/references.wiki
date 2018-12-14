@@ -5,6 +5,11 @@
 
 * **[Computer Vision for Autonomous Vehicles_Problems, Datasets and State-of-the-Art](https://arxiv.org/abs/1704.05519)**
 
+### [Articles from cv-tricks](https://cv-tricks.com/)
+* [ResNet, AlexNet, VGGNet, Inception: Understanding various architectures of Convolutional Networks](https://cv-tricks.com/cnn/understand-resnet-alexnet-vgg-inception/)
+* [Zero to Hero: Guide to Object Detection using Deep Learning: Faster R-CNN,YOLO,SSD](https://cv-tricks.com/object-detection/faster-r-cnn-yolo-ssd/)
+* [Bias-Variance trade-off in Machine Learning](https://cv-tricks.com/machine-learning/bias-variance-trade-off/)
+
 ### Yolo
 * **Yolo-v1**: **[You Only Look Once: unified, real-time object detection](https://arxiv.org/abs/1506.02640)**, J. Redmon et al., CVPR 2016
   - **[Bounding box object detectors: understanding YOLO](http://christopher5106.github.io/object/detectors/2017/08/10/bounding-box-object-detectors-understanding-yolo.html)**, C. Bourez.
