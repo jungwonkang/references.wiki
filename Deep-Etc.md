@@ -117,23 +117,17 @@
 
 
 ## Etc
-* [Matrix Calculus You Need For Deep Learning](http://explained.ai/matrix-calculus/index.html?fbclid=IwAR31gkABvEWoCpJdkeQAakRAw1XcSaxhi2bzh-87EHx_k49cGtZXk8Rr8tI)
-
 * [Conditional Variational AutoEncoder on the MNIST data set using the PyTroch](https://github.com/lyeoni/pytorch-mnist-CVAE?fbclid=IwAR3EOZXL8dEp26fdLkyRqvv3qzkFG4o42OxrbmVkao0w9SbD0ZmMEd-L9MU)
 
 * https://www.edureka.co/blog/
 
 * [Object Detection Tutorial in TensorFlow: Real-Time Object Detection](https://www.edureka.co/blog/tensorflow-object-detection-tutorial/?fbclid=IwAR2TTDbn8GqQzAJi5DWMqcU5v6SsOOrbTYszrCGH64ZbxggrhkF7RaKIiVo)
 
-* [Machine Learning and Probability (in Korean)](https://devkihyun.github.io/study/Machine-learining-and-Probability/?fbclid=IwAR2s8j_0K5r111GW2OLhL4Mxwz8PFhQGx-OlLqhVVYB9SDzkNzgiVe-i-JI)
-
 * [Lunit tech blog (in Korean)](https://blog.lunit.io/)
 
 * https://blog.openai.com/
 
 * [Variational AutoEncoder](https://youtu.be/uaaqyVS9-rM)
-
-* [Mathematics for Machine Learning](https://mml-book.github.io/)
 
 * [Machine Learning Yearning (in Korean)](https://github.com/deep-diver/Machine-Learning-Yearning-Korean-Translation/blob/master/README.md?fbclid=IwAR3wsrP9gBiBpuoeRvy2dooMF2H3VDR8wFnBrIJU9pGsAFml48zuwq3I2Bs)
 
