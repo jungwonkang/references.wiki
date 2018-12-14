@@ -48,6 +48,8 @@
   - DetNet, 2018, https://arxiv.org/abs/1804.06215
 
 ### Etc
+* [Object detection tutorial in tensorFlow: real-time object detection](https://www.edureka.co/blog/tensorflow-object-detection-tutorial/?fbclid=IwAR2TTDbn8GqQzAJi5DWMqcU5v6SsOOrbTYszrCGH64ZbxggrhkF7RaKIiVo)
+
 * [Tutorials of object detection using deep learning](https://hoya012.github.io/?fbclid=IwAR195hKkUBDQMZroXy0vRrCGgoaC1d6xqSgpc4XxntFO9yuYvCibYUc8p-g)
 
 * [A paper list of object detection using deep learning](https://github.com/hoya012/deep_learning_object_detection?fbclid=IwAR1FvV0namtaZkzTtTU_bVkqXgZqGy4zOcm9yNBSYAGmtYCPw6sfNKcK9hw)
