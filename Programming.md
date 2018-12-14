@@ -7,9 +7,9 @@
 
 * [Scipy lecture notes](http://www.scipy-lectures.org/index.html)
 
+
 ## Python - Utility
 * [Imgaug: python-based data augmentation library](https://github.com/aleju/imgaug)
-<br/>
 
 
 ## PyTorch
@@ -18,25 +18,25 @@
   - Slides: http://bit.ly/PyTorchZeroAll 
   - Videos: http://bit.ly/PyTorchVideo
 
-* [Introduction to PyTorch Code Examples: An overview of training, models, loss functions and optimizers](https://cs230-stanford.github.io/pytorch-getting-started.html)
+* [Introduction to pytorch code examples: an overview of training, models, loss functions and optimizers](https://cs230-stanford.github.io/pytorch-getting-started.html)
 
-* [PyTorch Tutorial for Deep Learning Researchers (by Yunjey Choi)](https://github.com/yunjey/pytorch-tutorial)
+* [PyTorch tutorial for deep learning researchers (by Yunjey Choi)](https://github.com/yunjey/pytorch-tutorial)
 
 * [PyTorch FastCampus (by Gunho Choi)](https://github.com/GunhoChoi/PyTorch-FastCampus)
 
-* [Kind PyTorch Tutorial for beginners (by Gunho Choi)](https://github.com/GunhoChoi/Kind-PyTorch-Tutorial)
+* [Kind pytorch tutorial for beginners (by Gunho Choi)](https://github.com/GunhoChoi/Kind-PyTorch-Tutorial)
 
-* [EPFL EE-559 - Deep Learning (Spring 2019)](https://fleuret.org/ee559/)
+* [EPFL EE-559 - deep learning (Spring 2019)](https://fleuret.org/ee559/)
 
 * How to use dataloader
   - [A detailed example of how to generate your data in parallel with PyTorch](https://stanford.edu/~shervine/blog/pytorch-how-to-generate-data-parallel#)
-  - [PyTorch Dataset and DataLoader](https://www.kaggle.com/pinocookie/pytorch-dataset-and-dataloader)
+  - [PyTorch dataset and dataLoader](https://www.kaggle.com/pinocookie/pytorch-dataset-and-dataloader)
 
 
 ## Tensorflow
-* [Simple function module with Tensorflow C API](https://github.com/gellston/OpenCodeModule?fbclid=IwAR2_TY56n7J7nUpLlhiE9wfDnVDkHYwCN4b9oi5U0I0kWt8g-dGqVhLaCQ4)
+* [Simple function module with tensorflow C API](https://github.com/gellston/OpenCodeModule?fbclid=IwAR2_TY56n7J7nUpLlhiE9wfDnVDkHYwCN4b9oi5U0I0kWt8g-dGqVhLaCQ4)
 
-* [Awesome TensorFlow](https://github.com/jtoy/awesome-tensorflow)
+* [Awesome tensorFlow](https://github.com/jtoy/awesome-tensorflow)
 
 ### [Articles from cv-tricks](https://cv-tricks.com/)
 * [Quick complete Tensorflow tutorial to understand and run Alexnet, VGG, Inceptionv3, Resnet and squeezeNet networks](https://cv-tricks.com/tensorflow-tutorial/understanding-alexnet-resnet-squeezenetand-running-on-tensorflow/)
@@ -44,13 +44,13 @@
 * [A quick complete tutorial to save and restore Tensorflow models](https://cv-tricks.com/tensorflow-tutorial/save-restore-tensorflow-models-quick-complete-tutorial/)
 * [Tensorflow Tutorial 2: image classifier using convolutional neural network](https://cv-tricks.com/tensorflow-tutorial/training-convolutional-neural-network-for-image-classification/)
 * [Image Segmentation using deconvolution layer in Tensorflow](https://cv-tricks.com/image-segmentation/transpose-convolution-in-tensorflow/)
-* [Breaking Deep Learning with Adversarial examples using Tensorflow](https://cv-tricks.com/how-to/breaking-deep-learning-with-adversarial-examples-using-tensorflow/)
-* [Keras tutorial: Practical guide from getting started to developing complex deep neural network](https://cv-tricks.com/tensorflow-tutorial/keras/)
-* [Fine-tuning Convolutional Neural Network on own data using Keras Tensorflow](https://cv-tricks.com/keras/fine-tuning-tensorflow/)
+* [Breaking deep learning with adversarial examples using tensorflow](https://cv-tricks.com/how-to/breaking-deep-learning-with-adversarial-examples-using-tensorflow/)
+* [Keras tutorial: practical guide from getting started to developing complex deep neural network](https://cv-tricks.com/tensorflow-tutorial/keras/)
+* [Fine-tuning convolutional neural network on own data using keras tensorflow](https://cv-tricks.com/keras/fine-tuning-tensorflow/)
 
 
 ## ROS
-* [[ROS Tutorials] TensorFlow Image Recognition in 5 Steps with ROS Development Studio](https://youtu.be/AlGnUl1QFac)
+* [[ROS Tutorials] Tensorflow image recognition in 5 steps with ROS development studio](https://youtu.be/AlGnUl1QFac)
 
 * [The Construct Sim](http://www.theconstructsim.com/)
 
@@ -58,6 +58,6 @@
 
 * [ROS courses](http://wiki.ros.org/Courses)
 
-* [Programming for Robotics (ROS) (ETH)](https://www.youtube.com/playlist?list=PLE-BQwvVGf8HOvwXPgtDfWoxd4Cc6ghiP)
+* [Programming for robotics (ROS) (ETH)](https://www.youtube.com/playlist?list=PLE-BQwvVGf8HOvwXPgtDfWoxd4Cc6ghiP)
 
 
