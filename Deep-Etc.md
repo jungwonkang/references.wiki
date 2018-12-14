@@ -127,8 +127,6 @@
 
 * [Machine Learning and Probability (in Korean)](https://devkihyun.github.io/study/Machine-learining-and-Probability/?fbclid=IwAR2s8j_0K5r111GW2OLhL4Mxwz8PFhQGx-OlLqhVVYB9SDzkNzgiVe-i-JI)
 
-* [Awesome TensorFlow](https://github.com/jtoy/awesome-tensorflow)
-
 * [Lunit tech blog (in Korean)](https://blog.lunit.io/)
 
 * https://blog.openai.com/
