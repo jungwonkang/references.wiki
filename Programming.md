@@ -33,6 +33,16 @@
 
 * [Awesome TensorFlow](https://github.com/jtoy/awesome-tensorflow)
 
+### [Articles from cv-tricks](https://cv-tricks.com/)
+* [Quick complete Tensorflow tutorial to understand and run Alexnet, VGG, Inceptionv3, Resnet and squeezeNet networks](https://cv-tricks.com/tensorflow-tutorial/understanding-alexnet-resnet-squeezenetand-running-on-tensorflow/)
+* [TensorFlow Tutorial: 10 minutes Practical TensorFlow lesson for quick learners](https://cv-tricks.com/artificial-intelligence/deep-learning/deep-learning-frameworks/tensorflow-tutorial/)
+* [A quick complete tutorial to save and restore Tensorflow models](https://cv-tricks.com/tensorflow-tutorial/save-restore-tensorflow-models-quick-complete-tutorial/)
+* [Tensorflow Tutorial 2: image classifier using convolutional neural network](https://cv-tricks.com/tensorflow-tutorial/training-convolutional-neural-network-for-image-classification/)
+* [Image Segmentation using deconvolution layer in Tensorflow](https://cv-tricks.com/image-segmentation/transpose-convolution-in-tensorflow/)
+* [Breaking Deep Learning with Adversarial examples using Tensorflow](https://cv-tricks.com/how-to/breaking-deep-learning-with-adversarial-examples-using-tensorflow/)
+* [Keras tutorial: Practical guide from getting started to developing complex deep neural network](https://cv-tricks.com/tensorflow-tutorial/keras/)
+* [Fine-tuning Convolutional Neural Network on own data using Keras Tensorflow](https://cv-tricks.com/keras/fine-tuning-tensorflow/)
+
 
 ## ROS
 * [[ROS Tutorials] TensorFlow Image Recognition in 5 Steps with ROS Development Studio](https://youtu.be/AlGnUl1QFac)
