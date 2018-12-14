@@ -1,17 +1,17 @@
 ## Domain Adaptation
-* **[Unsupervised domain adaptation by backpropagation](https://arxiv.org/pdf/1409.7495.pdf)**, Y. Ganin et al., 2015
-  - **H-divergence theory**: **[A theory of learning from different domains](http://www.alexkulesza.com/pubs/adapt_mlj10.pdf)**
+* [Unsupervised domain adaptation by backpropagation (2015)](https://arxiv.org/pdf/1409.7495.pdf)
+  - H-divergence theory: [A theory of learning from different domains](http://www.alexkulesza.com/pubs/adapt_mlj10.pdf)
 
-* **[Domain-adversarial training of neural network](http://jmlr.org/papers/volume17/15-239/15-239.pdf)**, Y. Ganin et al., 2016
-    - **[Domain-adversarial neural network in tensorflow](https://github.com/pumpikano/tf-dann)**
+* [Domain-adversarial training of neural network (2016)](http://jmlr.org/papers/volume17/15-239/15-239.pdf)
+    - [Domain-adversarial neural network in tensorflow](https://github.com/pumpikano/tf-dann)
 
-* **[Domain adaptive faster R-CNN for object detection in the wild](https://arxiv.org/abs/1803.03243)**, Y. Chen et al., CVPR 2018
+* [Domain adaptive faster R-CNN for object detection in the wild(CVPR 2018)](https://arxiv.org/abs/1803.03243)
 
-* **[Adversarial discriminative domain adaptation](https://arxiv.org/abs/1702.05464)**
+* [Adversarial discriminative domain adaptation](https://arxiv.org/abs/1702.05464)
 <br/>
 
 
-## Adversarial
+## Adversarial Attacks
 * [Attacking Machine Learning with Adversarial Examples](https://blog.openai.com/adversarial-example-research/)
 
 * [Adversarial Attacks and Defences for Convolutional Neural Networks](https://medium.com/onfido-tech/adversarial-attacks-and-defences-for-convolutional-neural-networks-66915ece52e7)
@@ -21,7 +21,7 @@
 ## GCN(Graph Convolutional Network)
 * [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
 
-* **Thomas Kipf (in Max Welling group)**
+* Thomas Kipf (in Max Welling group)
   - https://tkipf.github.io/graph-convolutional-networks/
   - http://tkipf.github.io/misc/SlidesCambridge.pdf (52 pages)
   - http://deeploria.gforge.inria.fr/thomasTalk.pdf (100 pages)
