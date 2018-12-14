@@ -101,8 +101,6 @@
 
 * https://www.edureka.co/blog/
 
-* [Object Detection Tutorial in TensorFlow: Real-Time Object Detection](https://www.edureka.co/blog/tensorflow-object-detection-tutorial/?fbclid=IwAR2TTDbn8GqQzAJi5DWMqcU5v6SsOOrbTYszrCGH64ZbxggrhkF7RaKIiVo)
-
 * [Lunit tech blog (in Korean)](https://blog.lunit.io/)
 
 * https://blog.openai.com/
