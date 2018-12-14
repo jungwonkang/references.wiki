@@ -1,7 +1,8 @@
 ## Book
-* Deep learning, Ian Goodfellow et al., 2016
+* Deep learning (by Ian Goodfellow et al., 2016)
   - Original (provides no PDF): http://www.deeplearningbook.org/
   - PDF version: https://github.com/janishar/mit-deep-learning-book-pdf
+* Deep Learning with Python (by François Chollet)
 <br/>
 
 ## Article in Deep learning for visual understanding (in IEEE SPM)
