@@ -12,9 +12,9 @@
 
 
 ## Adversarial Attacks
-* [Attacking Machine Learning with Adversarial Examples](https://blog.openai.com/adversarial-example-research/)
+* [Attacking machine learning with adversarial examples](https://blog.openai.com/adversarial-example-research/)
 
-* [Adversarial Attacks and Defences for Convolutional Neural Networks](https://medium.com/onfido-tech/adversarial-attacks-and-defences-for-convolutional-neural-networks-66915ece52e7)
+* [Adversarial attacks and defences for CNN](https://medium.com/onfido-tech/adversarial-attacks-and-defences-for-convolutional-neural-networks-66915ece52e7)
 <br/>
 
 
@@ -35,7 +35,7 @@
 ## RNN
 * [Understanding LSTM networks (by Colah)](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 * [LSTM (in Korean)](https://youtu.be/bX6GLbpw-A4)
-* [Illustrated Guide to LSTM’s and GRU’s: A step by step explanation](https://towardsdatascience.com/illustrated-guide-to-lstms-and-gru-s-a-step-by-step-explanation-44e9eb85bf21)
+* [Illustrated guide to LSTM’s and GRU’s: a step by step explanation](https://towardsdatascience.com/illustrated-guide-to-lstms-and-gru-s-a-step-by-step-explanation-44e9eb85bf21)
 <br/>
 
 
