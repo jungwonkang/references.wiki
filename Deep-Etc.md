@@ -111,7 +111,5 @@
 
 * [Machine Learning Yearning (in Korean)](https://github.com/deep-diver/Machine-Learning-Yearning-Korean-Translation/blob/master/README.md?fbclid=IwAR3wsrP9gBiBpuoeRvy2dooMF2H3VDR8wFnBrIJU9pGsAFml48zuwq3I2Bs)
 
-* [Introduction to Applied Linear Algebra](https://web.stanford.edu/~boyd/vmls/?fbclid=IwAR0CTLLqSpONG4rU29ZHJpOWZtYdXYISdNLU6kbZ-rKga5dxUa5mBgNjYA4)
-
 * [The 50 Best Public Datasets for Machine Learning](https://medium.com/datadriveninvestor/the-50-best-public-datasets-for-machine-learning-d80e9f030279?fbclid=IwAR0QYylY-wGwTBv8G00KxdTZF9h-Bx22ifjpzO7IaZdjpPXmotca4ui-Dok)
 <br/>
