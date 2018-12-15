@@ -79,7 +79,7 @@
 * [Build your own visual-inertial odometry aided cost-effective and open-source autonomous drone (2017)](https://arxiv.org/pdf/1708.06652.pdf)
   - https://github.com/ethz-asl/mav_dji_ros_interface
 
-* [A benchmark comparison of monocular visual-inertial odometry algorithms for flying robots](http://rpg.ifi.uzh.ch/docs/ICRA18_Delmerico.pdf)**, J. Delmerico, ICRA 2018
+* [A benchmark comparison of monocular visual-inertial odometry algorithms for flying robots (ICRA 2018)](http://rpg.ifi.uzh.ch/docs/ICRA18_Delmerico.pdf)
 
 ### Visual-inertial Using MSCKF
 * [A multi-state constraint Kalman filter for vision-aided inertial navigation](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.437.1085&rep=rep1&type=pdf)
