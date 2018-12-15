@@ -10,7 +10,7 @@
   - [Machine vision toolbox for matlab (release 3)](http://www.petercorke.com/MVTB/vision.pdf)
 
 * Transformations
-  - [Lie Groups for 2D and 3D Transformations](http://ethaneade.com/lie.pdf)
+  - [Lie groups for 2D and 3D transformations](http://ethaneade.com/lie.pdf)
 
   - [Lie groups and lie algebras in robotics](https://pdfs.semanticscholar.org/ec46/01c4bf6a8c4072bc16de38766c6d596e0e67.pdf)
 
