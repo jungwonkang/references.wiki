@@ -1,19 +1,19 @@
 
 ## Uncategorized yet
-* **Quadrotors and accelerometers: state estimation with an improved dynamic model**
+* Quadrotors and accelerometers: state estimation with an improved dynamic model
 
-* **[3D LIDAR mapping (CSIRO)](https://research.csiro.au/robotics/tag/3d-lidar-mapping/)**
+* [3D LIDAR mapping (CSIRO)](https://research.csiro.au/robotics/tag/3d-lidar-mapping/)
 
-* **[Mapping on demand: local perception and 3D navigation (Univ of Bonn)](https://www.ais.uni-bonn.de/MoD/)**
+* [Mapping on demand: local perception and 3D navigation (Univ of Bonn)](https://www.ais.uni-bonn.de/MoD/)
 
-* **[Unmanned aerial vehicles: a survey on civil applications and key research challenges](https://arxiv.org/pdf/1805.00881.pdf)**
+* [Unmanned aerial vehicles: a survey on civil applications and key research challenges](https://arxiv.org/pdf/1805.00881.pdf)
 <br/>
 
 
 ## Article
-* **[Open source visual SLAM evaluation](https://nicolovaligi.com/open-source-visual-slam-evaluation.html)**
+* [Open source visual SLAM evaluation](https://nicolovaligi.com/open-source-visual-slam-evaluation.html)
 
-* **[How can deep learning help robotics and SLAM](https://nicolovaligi.com/deep-learning-robotics-slam.html)**
+* [How can deep learning help robotics and SLAM](https://nicolovaligi.com/deep-learning-robotics-slam.html)
 
 
 ## Groups
