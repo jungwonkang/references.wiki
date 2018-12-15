@@ -35,4 +35,5 @@
 - http://www.hizook.com/blog/2009/01/04/velodyne-hdl-64e-laser-rangefinder-lidar-pseudo-disassembled
 - http://beginnerflyer.com/build-a-drone/
 - https://maker.pro/custom/projects/diy-quadcopter-tutorial
+- https://m.blog.naver.com/dukuby/221331311095 (in Korean)
 <br/>
