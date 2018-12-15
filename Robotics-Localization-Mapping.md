@@ -38,25 +38,26 @@
 <br/>
 
 ## UWB-aided Localization
-* **A survey on indoor positioning technologies**
+* A survey on indoor positioning technologies
 
-* **Indoor aerial vehicle navigation using ultra wideband active two-way ranging**
+* Indoor aerial vehicle navigation using ultra wideband active two-way ranging
   - Written by timedomain.
 
-* **Comparison of SLAM algorithms with range only sensors**
+* Comparison of SLAM algorithms with range only sensors
   - EKF vs Smoothing
 
-* **Self-calibrating multi-sensor fusion with probabilistic measurement validation for seamless sensor switching on a UAV**, K. Hausman et al., ICRA 2016
+* Self-calibrating multi-sensor fusion with probabilistic measurement validation for seamless sensor switching on a UAV (ICRA 2016)
 
-* **Ultra-wideband-based localization for quadcopter navigation**, K. Guo et al., 2016
+* Ultra-wideband-based localization for quadcopter navigation (2016)
   - EKF with UWB only (without IMU)
 
-* **Ultra-wideband aided fast localization and mapping system**, C. Wang et al., IROS 2017
+* Ultra-wideband aided fast localization and mapping system (IROS 2017)
 
-* **Multi-modal mapping and localization of unmanned aerial robots based on UWB and RGB-D sensing**, F. J. Perez-Grau et al., IROS 2017
+* Multi-modal mapping and localization of unmanned aerial robots based on UWB and RGB-D sensing (IROS 2017)
 
-* **Graph optimization approach to localization with IMU and ultra-wideband measurements**
-  - **[GOMSF: Graph-optimization based multi-sensor fusion for robust UAV pose estimation](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/248934/ICRA18_0836_FI.pdf?sequence=1&isAllowed=y)**
+* Graph optimization approach to localization with IMU and ultra-wideband measurements
+
+* [GOMSF: Graph-optimization based multi-sensor fusion for robust UAV pose estimation](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/248934/ICRA18_0836_FI.pdf?sequence=1&isAllowed=y)
 <br/>
 
 ## VIO
@@ -91,12 +92,12 @@
   - https://github.com/utiasSTARS/msckf-swf-comparison
 
 ## LiDAR SLAM
-* **Real-time loop closure in 2D LIDAR SLAM**
+* Real-time loop closure in 2D LIDAR SLAM
   - Cartographer: https://github.com/googlecartographer
-  - **Improving google's cartographer 3D mapping by continuous-time SLAM**
-  - **Continuous-time SLAM: improving Google’s cartographer 3D mapping**
+  - Improving google's cartographer 3D mapping by continuous-time SLAM
+  - Continuous-time SLAM: improving Google’s cartographer 3D mapping
 
-* **LOAM: lidar odometry and mapping in real-time**
+* LOAM: lidar odometry and mapping in real-time
   - http://www.frc.ri.cmu.edu/~jizhang03/
   - http://wiki.ros.org/loam_velodyne
   - https://github.com/daobilige-su/loam_velodyne
