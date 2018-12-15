@@ -9,9 +9,12 @@
   - [Robotics toolbox for matlab  (release 9)](http://www.petercorke.com/RTB/robot.pdf)
   - [Machine vision toolbox for matlab (release 3)](http://www.petercorke.com/MVTB/vision.pdf)
 
-* [Lie groups and lie algebras in robotics](https://pdfs.semanticscholar.org/ec46/01c4bf6a8c4072bc16de38766c6d596e0e67.pdf)
+* Transformations
+  - [Lie Groups for 2D and 3D Transformations](http://ethaneade.com/lie.pdf)
 
-* [A tutorial on SE3 transformation parameterizations and on-manifold optimization](http://ingmec.ual.es/~jlblanco/papers/jlblanco2010geometry3D_techrep.pdf)
+  - [Lie groups and lie algebras in robotics](https://pdfs.semanticscholar.org/ec46/01c4bf6a8c4072bc16de38766c6d596e0e67.pdf)
+
+  - [A tutorial on SE3 transformation parameterizations and on-manifold optimization](http://ingmec.ual.es/~jlblanco/papers/jlblanco2010geometry3D_techrep.pdf)
 <br/>
 
 ## Keywords
