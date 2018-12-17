@@ -10,40 +10,42 @@
 * **Vote3deep: fast object detection in 3d point clouds using efficient convolutional neural networks**
 * **[Complex-YOLO: Real-time 3D Object Detection on Point Clouds](https://arxiv.org/pdf/1803.06199.pdf)**
 
-* **[MaskFusion: Real-Time Recognition, Tracking and Reconstruction of Multiple Moving Objects](http://visual.cs.ucl.ac.uk/pubs/maskfusion/?fbclid=IwAR024c_fnI1nhCQCZ34WKYV7YECDYRSVlQrEelycrUj9TSFiLRdudxmyFbg)**
+* **[MaskFusion: Real-Time Recognition, Tracking and Reconstruction of Multiple Moving Objects](http://visual.cs.ucl.ac.uk/pubs/maskfusion/?fbclid=IwAR024c_fnI1nhCQCZ34WKYV7YECDYRSVlQrEelycrUj9TSFiLRdudxmyFbg)
 
-* **[PointSeg: Real-Time Semantic Segmentation Based on 3D LiDAR Point Cloud](https://arxiv.org/pdf/1807.06288.pdf)**
+* [PointSeg: Real-Time Semantic Segmentation Based on 3D LiDAR Point Cloud](https://arxiv.org/pdf/1807.06288.pdf)
 <br/>
 
 ## 3D Segmentation (Point cloud segmentation)
 
 * [3D machine learning](https://github.com/timzhang642/3D-Machine-Learning)
 
-* **[Semantic3D.net: A new large-scale point cloud classification benchmark](https://arxiv.org/abs/1704.03847)**, T. Hackel et al., 2017
+* [Semantic3D.net: A new large-scale point cloud classification benchmark (2017)](https://arxiv.org/abs/1704.03847)
   - **[Large-scale point cloud classification benchmark](http://www.semantic3d.net/)**
   - https://github.com/nsavinov/semantic3dnet
 
-* **[Large-scale point cloud segmentation with superpoint graphs](https://arxiv.org/abs/1711.09869)**, L. Landrieu et al., CVPR 2018
+* [Large-scale point cloud segmentation with superpoint graphs (CVPR 2018)](https://arxiv.org/abs/1711.09869)
   - https://github.com/loicland/superpoint_graph
   - https://youtu.be/Ijr3kGSU_tU
 
-* **[SnapNet: Unstructured point cloud semantic labeling using deep segmentation networks](https://blesaux.github.io/files/2017-11-10-aboulch-snapnet-CAG17.pdf)**, A. Boulch et al., Computer and Graphics 2017
+* [SnapNet: Unstructured point cloud semantic labeling using deep segmentation networks (2017)](https://blesaux.github.io/files/2017-11-10-aboulch-snapnet-CAG17.pdf)
   - https://github.com/aboulch/snapnet
 
-* **[PointNet: Deep learning on point sets for 3D classification and segmentation](https://arxiv.org/abs/1612.00593)**, C. R. Qi et al., CVPR 2017
+* [PointNet: Deep learning on point sets for 3D classification and segmentation (CVPR 2017)](https://arxiv.org/abs/1612.00593)
   - https://github.com/charlesq34/pointnet
   - http://stanford.edu/~rqi/pointnet/
 
-* **[PointNet++: Deep hierarchical feature learning on point sets in a metric space](https://arxiv.org/abs/1706.02413)**, C. R. Qi et al., NIPS 2017
+* [PointNet++: Deep hierarchical feature learning on point sets in a metric space (NIPS 2017)](https://arxiv.org/abs/1706.02413)
   - https://github.com/charlesq34/pointnet2
   - http://stanford.edu/~rqi/pointnet2/
 
-* **[Dynamic graph CNN for learning on point clouds](https://arxiv.org/abs/1801.07829)**, Y. Wang et al., 2018
+* [Dynamic graph CNN for learning on point clouds (2018)](https://arxiv.org/abs/1801.07829)
 
-* **[A graph-CNN for 3D point cloud classification](http://mirlab.org/conference_papers/International_Conference/ICASSP%202018/pdfs/0006279.pdf)**, Y. Zhang et al., ICASSP, 2018
+* [A graph-CNN for 3D point cloud classification (2018)](http://mirlab.org/conference_papers/International_Conference/ICASSP%202018/pdfs/0006279.pdf)
   - https://github.com/maggie0106/Graph-CNN-in-3D-Point-Cloud-Classification
 
-* **[Deep Semantic Classification for 3D LiDAR Data](http://ais.informatik.uni-freiburg.de/publications/papers/dewan17iros.pdf)**
+* [Deep semantic classification for 3D LiDAR Data](http://ais.informatik.uni-freiburg.de/publications/papers/dewan17iros.pdf)
 
-* **[Efficient Convolutions for Real-Time Semantic Segmentation of 3D Point Clouds](http://www.cs.toronto.edu/~wenjie/papers/3dv18.pdf)**
+* [Efficient convolutions for real-time semantic segmentation of 3D point clouds](http://www.cs.toronto.edu/~wenjie/papers/3dv18.pdf)
+
+* 3D recurrent neural networks with context fusion for point cloud semantic segmentation
 <br/>
