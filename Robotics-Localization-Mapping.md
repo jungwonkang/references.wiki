@@ -115,6 +115,8 @@
 <br/>
 
 ## SLAM with Deep Learning
+* [CVPR 2018 - International Workshop on Deep Learning for Visual SLAM](http://visualslam.ai/)
+
 * [DynaSLAM: tracking, mapping and inpainting in dynamic scenes (RA-L 2018)](https://arxiv.org/abs/1806.05620)
   - https://youtu.be/EabI_goFmQs
 
