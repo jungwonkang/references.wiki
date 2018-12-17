@@ -47,5 +47,5 @@
 
 * [Efficient convolutions for real-time semantic segmentation of 3D point clouds](http://www.cs.toronto.edu/~wenjie/papers/3dv18.pdf)
 
-* 3D recurrent neural networks with context fusion for point cloud semantic segmentation
+* [3D recurrent neural networks with context fusion for point cloud semantic segmentation (ECCV 2018)](http://openaccess.thecvf.com/content_ECCV_2018/papers/Xiaoqing_Ye_3D_Recurrent_Neural_ECCV_2018_paper.pdf)
 <br/>
