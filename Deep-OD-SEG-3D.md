@@ -18,7 +18,7 @@
 * [3D machine learning](https://github.com/timzhang642/3D-Machine-Learning)
 
 * [Semantic3D.net: A new large-scale point cloud classification benchmark (2017)](https://arxiv.org/abs/1704.03847)
-  - **[Large-scale point cloud classification benchmark](http://www.semantic3d.net/)**
+  - [Large-scale point cloud classification benchmark](http://www.semantic3d.net/)
   - https://github.com/nsavinov/semantic3dnet
 
 * [Large-scale point cloud segmentation with superpoint graphs (CVPR 2018)](https://arxiv.org/abs/1711.09869)
