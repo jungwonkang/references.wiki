@@ -9,6 +9,8 @@
   - [Robotics toolbox for matlab  (release 9)](http://www.petercorke.com/RTB/robot.pdf)
   - [Machine vision toolbox for matlab (release 3)](http://www.petercorke.com/MVTB/vision.pdf)
 
+* [Springer handbook of robotics](https://link.springer.com/referencework/10.1007%2F978-3-540-30301-5)
+
 * Transformations
   - [Lie groups for 2D and 3D transformations](http://ethaneade.com/lie.pdf)
 
