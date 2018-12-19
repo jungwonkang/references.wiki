@@ -11,6 +11,7 @@
 * [Complex-YOLO: Real-time 3D Object Detection on Point Clouds](https://arxiv.org/pdf/1803.06199.pdf)
 * [MaskFusion: Real-Time Recognition, Tracking and Reconstruction of Multiple Moving Objects](http://visual.cs.ucl.ac.uk/pubs/maskfusion/?fbclid=IwAR024c_fnI1nhCQCZ34WKYV7YECDYRSVlQrEelycrUj9TSFiLRdudxmyFbg)
 * [PointSeg: Real-Time Semantic Segmentation Based on 3D LiDAR Point Cloud](https://arxiv.org/pdf/1807.06288.pdf)
+* [Efficient convolutions for real-time semantic segmentation of 3D point clouds (3DV 2018)](http://www.cs.toronto.edu/~wenjie/papers/3dv18.pdf)
 <br/>
 
 ## 3D Segmentation (Point cloud segmentation)
