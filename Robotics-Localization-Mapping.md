@@ -129,7 +129,7 @@
 
 * [Recurrent-OctoMap: learning state-based map refinement for long-term semantic mapping with 3D-lidar data](https://arxiv.org/abs/1807.00925)
 
-* [MaskFusion: Real-Time Recognition, Tracking and Reconstruction of Multiple Moving Objects](http://visual.cs.ucl.ac.uk/pubs/maskfusion/?fbclid=IwAR024c_fnI1nhCQCZ34WKYV7YECDYRSVlQrEelycrUj9TSFiLRdudxmyFbg)
+* [MaskFusion: real-time recognition, tracking and reconstruction of multiple moving objects](http://visual.cs.ucl.ac.uk/pubs/maskfusion/?fbclid=IwAR024c_fnI1nhCQCZ34WKYV7YECDYRSVlQrEelycrUj9TSFiLRdudxmyFbg)
 <br/>
 
 ## Implementation
