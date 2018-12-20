@@ -57,6 +57,8 @@
 
 * Graph optimization approach to localization with IMU and ultra-wideband measurements
 
+* [Robust target-relative localization with ultra-wideband ranging and communication](https://arxiv.org/pdf/1802.08953.pdf)
+
 * [GOMSF: Graph-optimization based multi-sensor fusion for robust UAV pose estimation](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/248934/ICRA18_0836_FI.pdf?sequence=1&isAllowed=y)
 <br/>
 
