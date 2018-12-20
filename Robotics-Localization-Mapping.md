@@ -128,6 +128,8 @@
 * [Learning monocular visual odometry with dense 3D mapping from dense 3D flow](https://arxiv.org/abs/1803.02286?fbclid=IwAR1yuBYYXESruGTgYAGGTK7M-qcwJAmmbHDdPmog4G1iOlyOxVYPHzYoj9I)
 
 * [Recurrent-OctoMap: learning state-based map refinement for long-term semantic mapping with 3D-lidar data](https://arxiv.org/abs/1807.00925)
+
+* [MaskFusion: Real-Time Recognition, Tracking and Reconstruction of Multiple Moving Objects](http://visual.cs.ucl.ac.uk/pubs/maskfusion/?fbclid=IwAR024c_fnI1nhCQCZ34WKYV7YECDYRSVlQrEelycrUj9TSFiLRdudxmyFbg)
 <br/>
 
 ## Implementation
