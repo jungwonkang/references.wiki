@@ -3,6 +3,7 @@
 * AVOD: [Joint 3D proposal generation and object detection from view aggregation (2018)](https://arxiv.org/abs/1712.02294)
   - https://github.com/kujason/avod
 * [Fusing bird view LIDAR point cloud and front view camera image for deep object detection (2018)](https://arxiv.org/abs/1711.06703)
+* [SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size](https://arxiv.org/abs/1602.07360)
 * [Squeezeseg: convolutional neural nets with recurrent CRF for real-time road-object segmentation from 3d lidar point cloud (2017)](https://arxiv.org/pdf/1710.07368.pdf)
   - https://github.com/BichenWuUCB/SqueezeSeg
 * [HDNET: Exploiting HD Maps for 3D Object Detection](http://proceedings.mlr.press/v87/yang18b/yang18b.pdf)
