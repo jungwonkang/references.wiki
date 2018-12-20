@@ -5,7 +5,7 @@
 
 * Mapping, planning and exploration with pose SLAM (2017)
 
-* [Mapping, planning and detection strategies for autonomous exploration (JFR 2014)](https://pdfs.semanticscholar.org/554a/c3a942078ed8ea733828b7801d3c7e63fae6.pdf)
+* [Mapping, planning and sample detection strategies for autonomous exploration (JFR 2014)](https://pdfs.semanticscholar.org/554a/c3a942078ed8ea733828b7801d3c7e63fae6.pdf)
 
 * An architecture for robust UAV navigation in GPS-denied areas
 
