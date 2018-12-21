@@ -1,3 +1,7 @@
+## Article
+* [Fusing lidar and camera data — a survey of deep learning approaches](https://medium.com/@whatdhack/fusing-lidar-and-camera-data-a-survey-of-deep-learning-approaches-4b8ddedee2dc)
+<br/>
+
 ## 3D Object Detection
 * [Multi-view 3D object detection network for autonomous driving (MV3D) (CVPR 2017)](https://arxiv.org/abs/1611.07759) 
 * AVOD: [Joint 3D proposal generation and object detection from view aggregation (2018)](https://arxiv.org/abs/1712.02294)
