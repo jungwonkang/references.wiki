@@ -1,5 +1,5 @@
 ## Article
-* [Fusing lidar and camera data — a survey of deep learning approaches](https://medium.com/@whatdhack/fusing-lidar-and-camera-data-a-survey-of-deep-learning-approaches-4b8ddedee2dc)
+* [Fusing lidar and camera data - a survey of deep learning approaches](https://medium.com/@whatdhack/fusing-lidar-and-camera-data-a-survey-of-deep-learning-approaches-4b8ddedee2dc)
 <br/>
 
 ## 3D Object Detection
