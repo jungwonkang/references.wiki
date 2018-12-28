@@ -7,6 +7,10 @@
   - https://github.com/pamela-project/slambench2
 
 * Survey on computer vision for UAVs: current developments and trends
+
+* Visual simultaneous localization and mapping: a survey (2012)
+
+* Visual SLAM algorithms: a survey from 2010 to 2016 (2017)
 <br/>
 
 
