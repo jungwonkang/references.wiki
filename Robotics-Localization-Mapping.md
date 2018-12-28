@@ -115,6 +115,8 @@
   - https://jakobengel.github.io/
   - LSD-SLAM: large-scale direct monocular SLAM (ECCV 2014)
   - Large-Scale Direct SLAM with Stereo Cameras (IROS 2015)
+
+* [Loosely-coupled semi-direct monocular SLAM](https://arxiv.org/pdf/1807.10073v2.pdf)
 <br/>
 
 ## SLAM with Deep Learning
