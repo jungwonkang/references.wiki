@@ -62,8 +62,6 @@
 * Graph optimization approach to localization with IMU and ultra-wideband measurements
 
 * [Robust target-relative localization with ultra-wideband ranging and communication](https://arxiv.org/pdf/1802.08953.pdf)
-
-* [GOMSF: Graph-optimization based multi-sensor fusion for robust UAV pose estimation](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/248934/ICRA18_0836_FI.pdf?sequence=1&isAllowed=y)
 <br/>
 
 ## VIO
@@ -86,6 +84,12 @@
   - https://github.com/ethz-asl/mav_dji_ros_interface
 
 * [A benchmark comparison of monocular visual-inertial odometry algorithms for flying robots (ICRA 2018)](http://rpg.ifi.uzh.ch/docs/ICRA18_Delmerico.pdf)
+
+* [GOMSF: Graph-optimization based multi-sensor fusion for robust UAV pose estimation](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/248934/ICRA18_0836_FI.pdf?sequence=1&isAllowed=y)
+  - ROBIO: Robust visual inertial odometry using a direct EKF-based approach
+  - OKVIS: Keyframe-based visual inertial odometry using nonlinear optimization
+  - MSF: A robust and modular multi-sensor fusion approach applied to to MAV navigation
+<br/>
 
 ### Visual-inertial Using MSCKF
 * [A multi-state constraint Kalman filter for vision-aided inertial navigation](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.437.1085&rep=rep1&type=pdf)
