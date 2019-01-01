@@ -89,7 +89,6 @@
   - ROBIO: Robust visual inertial odometry using a direct EKF-based approach
   - OKVIS: Keyframe-based visual inertial odometry using nonlinear optimization
   - MSF: A robust and modular multi-sensor fusion approach applied to to MAV navigation
-<br/>
 
 ### Visual-inertial Using MSCKF
 * [A multi-state constraint Kalman filter for vision-aided inertial navigation](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.437.1085&rep=rep1&type=pdf)
@@ -100,6 +99,7 @@
 
 * [The battle for filter supremacy: a comparative study of the multi-state constraint Kalman filter and the sliding window filter](http://www.starslab.ca/wp-content/papercite-data/pdf/2015_clement_battle.pdf)
   - https://github.com/utiasSTARS/msckf-swf-comparison
+<br/>
 
 ## LiDAR SLAM
 * Real-time loop closure in 2D LIDAR SLAM
