@@ -14,7 +14,7 @@
 <br/>
 
 
-## SLAM backend
+## SLAM Backend
 ### Filtering and smoothing
 * Real-time monocular SLAM: why filter?
 
@@ -146,6 +146,8 @@
 * [GSLAM: A general simultaneous localization and mapping framework](https://github.com/zdzhaoyong/GSLAM)
 
 * [Autonomous-driving - SLAM](https://github.com/KarthickPN/Autonomous-Driving-SLAM?fbclid=IwAR1AfwlcgvykYkFoca_ZXt6_O2LN2VWD7sPCSa1pkETzjbkA_SWffEH9KBY)
+
+* [Ceres Solver — A Large Scale Non-linear Optimization Library](http://ceres-solver.org/)
 
 * [RTAB-Map as an open-source lidar and visual SLAM library for large-scale and long-term online operation](
 https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/7/7a/Labbe18JFR_preprint.pdf)
