@@ -28,7 +28,7 @@
 
 
 ## Etc
-- http://www.teevr.com/teelabs/e/tech.php?fbclid=IwAR0JVzaZMa8E7efRgfMd3uA_O9vkghgjt82wK3dJd-4xcnFx5T5JJHnIlJY#firstPage
+- http://www.teevr.com/
 - [Computer vision for autonomous vehicles: problems, datasets and state-of-the-art](https://arxiv.org/abs/1704.05519)
 - https://www.ptgrey.com/KB/10694
 - http://www.mogi.bme.hu/TAMOP/jarmurendszerek_iranyitasa_angol/ch03.html
