@@ -14,4 +14,4 @@
   - [Bayesian statistics: an introduction](https://youtu.be/Pahyv9i_X2k)
 
 * Etc
-  - [Bayesian v Frequentist Inference](https://youtu.be/meivbbfHmK0)
+  - [Bayesian vs Frequentist Inference](https://youtu.be/meivbbfHmK0)
