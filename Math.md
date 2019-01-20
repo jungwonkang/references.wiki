@@ -12,3 +12,6 @@
 
 * [zedstatistics](https://www.youtube.com/channel/UC6AVa0vSrCpuskzGDDKz_EQ)
   - [Bayesian statistics: an introduction](https://youtu.be/Pahyv9i_X2k)
+
+* Etc
+  - [Bayesian v Frequentist Inference](https://youtu.be/meivbbfHmK0)
