@@ -11,6 +11,9 @@
 * Visual simultaneous localization and mapping: a survey (2012)
 
 * Visual SLAM algorithms: a survey from 2010 to 2016 (2017)
+
+* [Course on SLAM (Joan Sola)](https://www.iri.upc.edu/people/jsola/JoanSola/objectes/toolbox/courseSLAM.pdf)
+  - [SLAM Toolbox for MATLAB](https://www.iri.upc.edu/people/jsola/JoanSola/eng/toolbox.html)
 <br/>
 
 
