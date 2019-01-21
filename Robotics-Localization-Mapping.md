@@ -14,6 +14,7 @@
 
 * [Course on SLAM (Joan Sola)](https://www.iri.upc.edu/people/jsola/JoanSola/objectes/toolbox/courseSLAM.pdf)
   - [SLAM Toolbox for MATLAB](https://www.iri.upc.edu/people/jsola/JoanSola/eng/toolbox.html)
+  - https://github.com/joansola/slamtb
 <br/>
 
 
