@@ -48,6 +48,8 @@
 * [Keras tutorial: practical guide from getting started to developing complex deep neural network](https://cv-tricks.com/tensorflow-tutorial/keras/)
 * [Fine-tuning convolutional neural network on own data using keras tensorflow](https://cv-tricks.com/keras/fine-tuning-tensorflow/)
 
+## C/C++
+* [SoEN:Software Engineering (in Korean)](http://soen.kr/)
 
 ## ROS
 * [[ROS Tutorials] Tensorflow image recognition in 5 steps with ROS development studio](https://youtu.be/AlGnUl1QFac)
