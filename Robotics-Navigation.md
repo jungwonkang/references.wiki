@@ -21,4 +21,6 @@
 * [Autonomous quadrotor 3D mapping and exploration using exact occupancy probabilities](https://youtu.be/I_1rXV2XRqk)
 
 * [Short-term UAV path-planning with monocular-inertial SLAM in the loop (ICRA 2017)](https://youtu.be/Izn_vVb_M-E)
+
+* A mission management system for complex aerial logistics by multiple unmanned aerial vehicles in MBZIRC 2017
 <br/>
