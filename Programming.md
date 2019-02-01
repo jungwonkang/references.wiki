@@ -7,6 +7,8 @@
 
 * [Scipy lecture notes](http://www.scipy-lectures.org/index.html)
 
+* [pythonspot.com](https://pythonspot.com/tag/wx/)
+
 
 ## Python - Utility
 * [Imgaug: python-based data augmentation library](https://github.com/aleju/imgaug)
