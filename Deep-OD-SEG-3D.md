@@ -17,6 +17,7 @@
 * [PointSeg: Real-Time Semantic Segmentation Based on 3D LiDAR Point Cloud](https://arxiv.org/pdf/1807.06288.pdf)
 * [Efficient convolutions for real-time semantic segmentation of 3D point clouds (3DV 2018)](http://www.cs.toronto.edu/~wenjie/papers/3dv18.pdf)
 * [Deep continuous fusion for multi-sensor 3D object detection (ECCV 2018)](http://openaccess.thecvf.com/content_ECCV_2018/papers/Ming_Liang_Deep_Continuous_Fusion_ECCV_2018_paper.pdf)
+* [SECOND: Sparsely Embedded Convolutional Detection](https://github.com/traveller59/second.pytorch)
 * [PointPillars: Fast encoders for object detection from point clouds](https://arxiv.org/pdf/1812.05784.pdf)
 <br/>
 
