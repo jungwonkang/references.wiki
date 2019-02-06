@@ -63,9 +63,10 @@
 ## ROS
 * [[ROS Tutorials] Tensorflow image recognition in 5 steps with ROS development studio](https://youtu.be/AlGnUl1QFac)
 
-* [The Construct Sim](http://www.theconstructsim.com/)
-
-* [The Construct](https://www.youtube.com/channel/UCt6Lag-vv25fTX3e11mVY1Q/videos)
+* The Construct Sim
+  - [The Construct Sim](http://www.theconstructsim.com/)
+  - [The Construct](https://www.youtube.com/channel/UCt6Lag-vv25fTX3e11mVY1Q/videos)
+  - [The NASA Curiosity Rover ROSject](https://urldefense.proofpoint.com/v2/url?u=https-3A__rds.theconstructsim.com_tc-5Fprojects_use-5Fproject-5Fshare-5Flink_ab7e9a02-2D8907-2D4208-2D996a-2Dba1f45c20db2&d=DwIBaQ&c=clK7kQUTWtAVEOVIgvi0NU5BOUHhpN0H8p7CSfnc_gI&r=0w3solp5fswiyWF2RL6rSs8MCeFamFEPafDTOhgTfYI&m=gDvIDhCu9apgBTAOKm-jaqo-NQv8mzYOfgwrdoTraDg&s=cAlUtoDgjR6ImnH6REDwwIub5wAM9q7mpNLCkDajB3w&e=)
 
 * [ROS courses](http://wiki.ros.org/Courses)
 
