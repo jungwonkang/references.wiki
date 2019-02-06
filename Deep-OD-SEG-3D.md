@@ -19,6 +19,7 @@
 * [Deep continuous fusion for multi-sensor 3D object detection (ECCV 2018)](http://openaccess.thecvf.com/content_ECCV_2018/papers/Ming_Liang_Deep_Continuous_Fusion_ECCV_2018_paper.pdf)
 * [SECOND: Sparsely embedded convolutional detection](https://github.com/traveller59/second.pytorch)
 * [PointPillars: Fast encoders for object detection from point clouds](https://arxiv.org/pdf/1812.05784.pdf)
+  - https://github.com/nutonomy/second.pytorch
 <br/>
 
 ## 3D Segmentation (Point cloud segmentation)
