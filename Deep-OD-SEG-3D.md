@@ -20,6 +20,7 @@
 * [SECOND: Sparsely embedded convolutional detection](https://github.com/traveller59/second.pytorch)
 * [PointPillars: Fast encoders for object detection from point clouds](https://arxiv.org/pdf/1812.05784.pdf)
   - https://github.com/nutonomy/second.pytorch
+* [3D object detection for autonomous driving using deep learning](https://github.com/fregu856/3DOD_thesis)
 <br/>
 
 ## 3D Segmentation (Point cloud segmentation)
