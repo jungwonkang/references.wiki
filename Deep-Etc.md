@@ -112,4 +112,6 @@
 * [The 50 Best Public Datasets for Machine Learning](https://medium.com/datadriveninvestor/the-50-best-public-datasets-for-machine-learning-d80e9f030279?fbclid=IwAR0QYylY-wGwTBv8G00KxdTZF9h-Bx22ifjpzO7IaZdjpPXmotca4ui-Dok)
 
 * [초짜 대학원생의 입장에서 이해하는 Auto-Encoding Variational Bayes (VAE)](http://jaejunyoo.blogspot.com/2017/04/auto-encoding-variational-bayes-vae-1.html)
+
+* [Deep Learning Drizzle](https://github.com/kmario23/deep-learning-drizzle)
 <br/>
