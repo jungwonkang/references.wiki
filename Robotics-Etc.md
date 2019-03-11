@@ -1,5 +1,8 @@
 
 ## Uncategorized yet
+
+* [KAIST urban data set](http://irap.kaist.ac.kr/dataset)
+
 * Quadrotors and accelerometers: state estimation with an improved dynamic model
 
 * [3D LIDAR mapping (CSIRO)](https://research.csiro.au/robotics/tag/3d-lidar-mapping/)
