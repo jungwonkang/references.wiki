@@ -8,6 +8,12 @@
   - https://github.com/d2l-ai/d2l-en
 <br/>
 
+
+## Lectures & Practices
+* [An interactive deep learning book with code, math, and discussions](http://d2l.ai/)
+<br/>
+
+
 ## Article in Deep learning for visual understanding (in IEEE SPM)
   * Advanced deep-learning techniques for salient and category-specific object detection: a survey
   * Conditional random fields meet deep neural networks for semantic segmentation: combining probabilistic graphical models with deep learning for structured prediction
