@@ -3,6 +3,7 @@
   - Original (provides no PDF): http://www.deeplearningbook.org/
   - PDF version: https://github.com/janishar/mit-deep-learning-book-pdf
 * Deep learning with python (by François Chollet)
+* [Dive into deep learning](https://en.d2l.ai/d2l-en.pdf)
 <br/>
 
 ## Article in Deep learning for visual understanding (in IEEE SPM)
