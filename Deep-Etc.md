@@ -98,8 +98,7 @@
 
 ## Etc
 * [VIP AI 101 CheatSheet for All](http://www.montreal.ai/ai4all.pdf)
-
-* https://montrealartificialintelligence.com/academy/
+  - https://montrealartificialintelligence.com/academy/
 
 * [Conditional Variational AutoEncoder on the MNIST data set using the PyTroch](https://github.com/lyeoni/pytorch-mnist-CVAE?fbclid=IwAR3EOZXL8dEp26fdLkyRqvv3qzkFG4o42OxrbmVkao0w9SbD0ZmMEd-L9MU)
 
