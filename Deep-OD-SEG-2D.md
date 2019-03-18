@@ -48,6 +48,8 @@
   - DetNet, 2018, https://arxiv.org/abs/1804.06215
 
 ### Etc
+* [An overview of object detection: one-stage methods](https://www.jeremyjordan.me/object-detection-one-stage/)
+
 * [Object detection tutorial in tensorFlow: real-time object detection](https://www.edureka.co/blog/tensorflow-object-detection-tutorial/?fbclid=IwAR2TTDbn8GqQzAJi5DWMqcU5v6SsOOrbTYszrCGH64ZbxggrhkF7RaKIiVo)
 
 * [Tutorials of object detection using deep learning](https://hoya012.github.io/?fbclid=IwAR195hKkUBDQMZroXy0vRrCGgoaC1d6xqSgpc4XxntFO9yuYvCibYUc8p-g)
