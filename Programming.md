@@ -11,6 +11,7 @@
 
 * [Python course](https://www.python-course.eu/index.php)
 
+* [Python studio (in Korean)](https://dojang.io/course/view.php?id=7)
 
 ## Python - Utility
 * [Imgaug: python-based data augmentation library](https://github.com/aleju/imgaug)
