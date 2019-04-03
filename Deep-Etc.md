@@ -51,6 +51,7 @@
 * [VDB(Variational Discriminator Bottleneck)/VAIL(Variation Adversarial Imitation Learning)]
   - [Variational Discriminator Bottleneck: Improving Imitation Learning, Inverse RL, and GANs by Constraining Information Flow](https://arxiv.org/abs/1810.00821)
 * [Progressive Growing of GANs for Improved Quality, Stability, and Variation](https://github.com/tkarras/progressive_growing_of_gans?fbclid=IwAR1iU0We7OPflbaCuk6dxQFLgv7Kuc15gvlvfDgH_vC3mn8PCwLlBIC8AE0)
+* [Semantic Image Synthesis with Spatially-Adaptive Normalization (Nvidia)](https://github.com/nvlabs/spade/)
 <br/>
 
 
