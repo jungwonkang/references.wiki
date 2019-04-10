@@ -36,6 +36,7 @@
 * [Understanding LSTM networks (by Colah)](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 * [LSTM (in Korean)](https://youtu.be/bX6GLbpw-A4)
 * [Illustrated guide to LSTM’s and GRU’s: a step by step explanation](https://towardsdatascience.com/illustrated-guide-to-lstms-and-gru-s-a-step-by-step-explanation-44e9eb85bf21)
+* [RNN, LSTM and GRU tutorial](https://jhui.github.io/2017/03/15/RNN-LSTM-GRU/)
 <br/>
 
 
