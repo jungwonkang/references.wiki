@@ -56,8 +56,14 @@
 
 * [A paper list of object detection using deep learning](https://github.com/hoya012/deep_learning_object_detection?fbclid=IwAR1FvV0namtaZkzTtTU_bVkqXgZqGy4zOcm9yNBSYAGmtYCPw6sfNKcK9hw)
 
-* **[Traffic-sign detection and classification in the wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/)**, Z. Zhu et al, CVPR 2016
-* **[이미지 Detection 문제와 딥러닝: YOLOv2로 얼굴인식하기(in Korean)](http://research.sualab.com/machine-learning/computer-vision/2018/05/14/image-detection-deep-learning.html)**
+* [Traffic-sign detection and classification in the wild](http://cg.cs.tsinghua.edu.cn/traffic-sign/), Z. Zhu et al, CVPR 2016
+
+* [이미지 Detection 문제와 딥러닝: YOLOv2로 얼굴인식하기(in Korean)](http://research.sualab.com/machine-learning/computer-vision/2018/05/14/image-detection-deep-learning.html)
+
+* [A Practical Guide to Object Detection using the Popular YOLO Framework - Part III (with Python codes)](https://www.analyticsvidhya.com/blog/2018/12/practical-guide-object-detection-yolo-framewor-python/)
+
+* [A Practical Implementation of the Faster R-CNN Algorithm for Object Detection (Part 2 - with Python codes)](https://www.analyticsvidhya.com/blog/2018/11/implementation-faster-r-cnn-python-object-detection/)
+
 
 ### Slide
 * https://zsc.github.io/megvii-pku-dl-course/slides/Lecture6(Object%20Detection).pdf
