@@ -39,6 +39,8 @@
 
 * [Autograd: Automatic Differentiation](https://pytorch.org/tutorials/beginner/blitz/autograd_tutorial.html)
 
+* [PyTorch tutorial distilled](https://towardsdatascience.com/pytorch-tutorial-distilled-95ce8781a89c)
+
 
 ## Tensorflow
 * [Simple function module with tensorflow C API](https://github.com/gellston/OpenCodeModule?fbclid=IwAR2_TY56n7J7nUpLlhiE9wfDnVDkHYwCN4b9oi5U0I0kWt8g-dGqVhLaCQ4)
