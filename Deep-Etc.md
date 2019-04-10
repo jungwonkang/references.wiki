@@ -66,6 +66,8 @@
 **Personal**
 * [Sung Kim](https://hunkim.github.io/ml/)
 * [Hwalsuk Lee (in Naver)](https://github.com/hwalsuklee)
+  - [Character Region Awareness for Text Detection](https://arxiv.org/abs/1904.01941)
+  - [What is wrong with scene text recognition model comparisons? dataset and model analysis](https://arxiv.org/abs/1904.01906)
 * [Taehoon Kim (in OpenAI)](https://carpedm20.github.io/)
 * [Yunjey Choi](https://github.com/yunjey/StarGAN)
 * [Sanja Fidler](https://www.cs.utoronto.ca/~fidler/)
