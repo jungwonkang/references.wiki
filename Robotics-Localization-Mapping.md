@@ -157,3 +157,15 @@
 https://introlab.3it.usherbrooke.ca/mediawiki-introlab/images/7/7a/Labbe18JFR_preprint.pdf)
 <br/>
 
+## Not categorized yet
+* [Ladybug & Velodyne dataset (Univ of Michigan)](http://robots.engin.umich.edu/Downloads/)
+
+* CubeSLAM: Monocular 3D Object SLAM
+  - https://arxiv.org/pdf/1806.00557.pdf
+  - https://youtu.be/QnVlexXi9_c
+
+* VITAMIN-E: VIsual Tracking And MappINg with Extremely Dense Feature Points (CVPR 2019)
+  - https://youtu.be/yfKccCmmMsM
+  - https://arxiv.org/pdf/1904.10324.pdf
+
+* [A-LOAM](https://github.com/HKUST-Aerial-Robotics/A-LOAM)
