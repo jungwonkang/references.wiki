@@ -1,37 +1,3 @@
-## Domain Adaptation
-* [Unsupervised domain adaptation by backpropagation (2015)](https://arxiv.org/pdf/1409.7495.pdf)
-  - H-divergence theory: [A theory of learning from different domains](http://www.alexkulesza.com/pubs/adapt_mlj10.pdf)
-
-* [Domain-adversarial training of neural network (2016)](http://jmlr.org/papers/volume17/15-239/15-239.pdf)
-    - [Domain-adversarial neural network in tensorflow](https://github.com/pumpikano/tf-dann)
-
-* [Domain adaptive faster R-CNN for object detection in the wild(CVPR 2018)](https://arxiv.org/abs/1803.03243)
-
-* [Adversarial discriminative domain adaptation](https://arxiv.org/abs/1702.05464)
-<br/>
-
-
-## Adversarial Attacks
-* [Attacking machine learning with adversarial examples](https://blog.openai.com/adversarial-example-research/)
-
-* [Adversarial attacks and defences for CNN](https://medium.com/onfido-tech/adversarial-attacks-and-defences-for-convolutional-neural-networks-66915ece52e7)
-<br/>
-
-
-## GCN(Graph Convolutional Network)
-* [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
-
-* Thomas Kipf (in Max Welling group)
-  - https://tkipf.github.io/graph-convolutional-networks/
-  - http://tkipf.github.io/misc/SlidesCambridge.pdf (52 pages)
-  - http://deeploria.gforge.inria.fr/thomasTalk.pdf (100 pages)
-
-* [GNN review (Google deepmind)](https://arxiv.org/abs/1806.01261)
-
-* [Graph neural networks: variations and applications](https://youtu.be/cWIeTMklzNg)
-<br/>
-
-
 ## RNN
 * [Understanding LSTM networks (by Colah)](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 * [LSTM (in Korean)](https://youtu.be/bX6GLbpw-A4)
@@ -60,6 +26,40 @@
 * [Reinforcement Learning: a comprehensive introduction [Part 0]](https://www.lpalmieri.com/posts/rl-introduction-00/)
 * [What is reinforcement learning? The complete guide](https://deepsense.ai/what-is-reinforcement-learning-the-complete-guide/)
 * [Demystifying Deep Reinforcement Learning](https://neuro.cs.ut.ee/demystifying-deep-reinforcement-learning/)
+<br/>
+
+
+## GCN(Graph Convolutional Network)
+* [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
+
+* Thomas Kipf (in Max Welling group)
+  - https://tkipf.github.io/graph-convolutional-networks/
+  - http://tkipf.github.io/misc/SlidesCambridge.pdf (52 pages)
+  - http://deeploria.gforge.inria.fr/thomasTalk.pdf (100 pages)
+
+* [GNN review (Google deepmind)](https://arxiv.org/abs/1806.01261)
+
+* [Graph neural networks: variations and applications](https://youtu.be/cWIeTMklzNg)
+<br/>
+
+
+## Domain Adaptation
+* [Unsupervised domain adaptation by backpropagation (2015)](https://arxiv.org/pdf/1409.7495.pdf)
+  - H-divergence theory: [A theory of learning from different domains](http://www.alexkulesza.com/pubs/adapt_mlj10.pdf)
+
+* [Domain-adversarial training of neural network (2016)](http://jmlr.org/papers/volume17/15-239/15-239.pdf)
+    - [Domain-adversarial neural network in tensorflow](https://github.com/pumpikano/tf-dann)
+
+* [Domain adaptive faster R-CNN for object detection in the wild(CVPR 2018)](https://arxiv.org/abs/1803.03243)
+
+* [Adversarial discriminative domain adaptation](https://arxiv.org/abs/1702.05464)
+<br/>
+
+
+## Adversarial Attacks
+* [Attacking machine learning with adversarial examples](https://blog.openai.com/adversarial-example-research/)
+
+* [Adversarial attacks and defences for CNN](https://medium.com/onfido-tech/adversarial-attacks-and-defences-for-convolutional-neural-networks-66915ece52e7)
 <br/>
 
 
