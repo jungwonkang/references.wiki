@@ -18,31 +18,7 @@
 
 
 ## PyTorch
-* PyTorchZeroToAll (by HKUST Prof. Sunghun Kim)
-  - Code: https://github.com/hunkim/PyTorchZeroToAll 
-  - Slides: http://bit.ly/PyTorchZeroAll 
-  - Videos: http://bit.ly/PyTorchVideo
-
-* [Introduction to pytorch code examples: an overview of training, models, loss functions and optimizers](https://cs230-stanford.github.io/pytorch-getting-started.html)
-
-* [PyTorch tutorial for deep learning researchers (by Yunjey Choi)](https://github.com/yunjey/pytorch-tutorial)
-
-* [PyTorch FastCampus (by Gunho Choi)](https://github.com/GunhoChoi/PyTorch-FastCampus)
-
-* [Kind pytorch tutorial for beginners (by Gunho Choi)](https://github.com/GunhoChoi/Kind-PyTorch-Tutorial)
-
-* [EPFL EE-559 - deep learning (Spring 2019)](https://fleuret.org/ee559/)
-
-* How to use dataloader
-  - [A detailed example of how to generate your data in parallel with PyTorch](https://stanford.edu/~shervine/blog/pytorch-how-to-generate-data-parallel#)
-  - [PyTorch dataset and dataLoader](https://www.kaggle.com/pinocookie/pytorch-dataset-and-dataloader)
-
-* [Autograd: Automatic Differentiation](https://pytorch.org/tutorials/beginner/blitz/autograd_tutorial.html)
-
-* [PyTorch tutorial distilled](https://towardsdatascience.com/pytorch-tutorial-distilled-95ce8781a89c)
-
-* [Getting Started with PyTorch Part 1: Understanding how Automatic Differentiation works](https://towardsdatascience.com/getting-started-with-pytorch-part-1-understanding-how-automatic-differentiation-works-5008282073ec)
-
+* https://github.com/jungwonkang/study_python/blob/master/pytorch/Reference.md
 
 ## Tensorflow
 * [Simple function module with tensorflow C API](https://github.com/gellston/OpenCodeModule?fbclid=IwAR2_TY56n7J7nUpLlhiE9wfDnVDkHYwCN4b9oi5U0I0kWt8g-dGqVhLaCQ4)
