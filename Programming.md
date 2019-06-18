@@ -18,7 +18,8 @@
 
 
 ## PyTorch
-* https://github.com/jungwonkang/study_python/blob/master/pytorch/Reference.md
+* [Link](https://github.com/jungwonkang/study_python/blob/master/pytorch/Reference_general.md)
+
 
 ## Tensorflow
 * [Simple function module with tensorflow C API](https://github.com/gellston/OpenCodeModule?fbclid=IwAR2_TY56n7J7nUpLlhiE9wfDnVDkHYwCN4b9oi5U0I0kWt8g-dGqVhLaCQ4)
