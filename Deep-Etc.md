@@ -3,6 +3,10 @@
 * [LSTM (in Korean)](https://youtu.be/bX6GLbpw-A4)
 * [Illustrated guide to LSTM’s and GRU’s: a step by step explanation](https://towardsdatascience.com/illustrated-guide-to-lstms-and-gru-s-a-step-by-step-explanation-44e9eb85bf21)
 * [RNN, LSTM and GRU tutorial](https://jhui.github.io/2017/03/15/RNN-LSTM-GRU/)
+* Generating Sequences With Recurrent Neural Networks
+* Conv LSTM
+  - Convolutional LSTM Network: A Machine Learning Approach for Precipitation Nowcasting
+  - https://www.quora.com/What-is-the-difference-between-ConvLSTM-and-CNN-LSTM
 <br/>
 
 
