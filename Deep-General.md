@@ -32,3 +32,7 @@
   - [A step by step backpropagation example](https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/)
   - [Forward and backpropagation in CNN](https://medium.com/@2017csm1006/forward-and-backpropagation-in-convolutional-neural-network-4dfa96d7b37e)
 <br/>
+
+## Etc
+  - [A guide to convolution arithmetic for deep learning](https://arxiv.org/abs/1603.07285)
+<br/>
