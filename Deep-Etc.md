@@ -33,7 +33,7 @@
 <br/>
 
 
-## GCN(Graph Convolutional Network)
+## Graph Network
 * [Graph-neural-networks](https://github.com/SeongokRyu/Graph-neural-networks)
 
 * Thomas Kipf (in Max Welling group)
@@ -42,6 +42,10 @@
   - http://deeploria.gforge.inria.fr/thomasTalk.pdf (100 pages)
 
 * [GNN review (Google deepmind)](https://arxiv.org/abs/1806.01261)
+
+* [DeepMind's library for building graph networks in Tensorflow and Sonnet](https://github.com/deepmind/graph_nets)
+
+* [Graph Attention Networks](http://petar-v.com/GAT/)
 
 * [Graph neural networks: variations and applications](https://youtu.be/cWIeTMklzNg)
 <br/>
