@@ -148,6 +148,7 @@
 
 ## Implementation
 * [GSLAM: A general simultaneous localization and mapping framework](https://github.com/zdzhaoyong/GSLAM)
+  - https://arxiv.org/pdf/1902.07995.pdf
 
 * [Autonomous-driving - SLAM](https://github.com/KarthickPN/Autonomous-Driving-SLAM?fbclid=IwAR1AfwlcgvykYkFoca_ZXt6_O2LN2VWD7sPCSa1pkETzjbkA_SWffEH9KBY)
 
