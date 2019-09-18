@@ -13,3 +13,11 @@
 
 * [Accelerometer & gyro tutorial](https://www.instructables.com/id/Accelerometer-Gyro-Tutorial/)
 <br/>
+
+
+## Etc
+* [hackaday.io](https://hackaday.io)
+
+* [땜스 전자연구소](https://m.blog.naver.com/PostList.nhn?blogId=ansdbtls4067)
+<br/>
+
