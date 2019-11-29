@@ -46,4 +46,5 @@
 - [Lidar Mapping with Ouster 3D Sensors](https://www.ouster.io/blog-posts/2019/3/29/lidar-mapping-with-ouster-3d-sensors?fbclid=IwAR1CO_qIdiDfFpSh02Fne1-iu4b1GZqAGNBlKykNcChnLxy7uc9e5O-9sCc)
 - [A Dataset for Semantic Segmentation of Point Cloud Sequences](https://arxiv.org/abs/1904.01416?fbclid=IwAR23bBICPg8P7aitWqiaSa5Dke1ojlGJvgfC40fW8tiqNiaOP3bVOhL149k)
   - http://www.ipb.uni-bonn.de/html/projects/semantic_kitti/videos/teaser.mp4
+- [Self-Driving Cars: A Survey](https://arxiv.org/abs/1901.04407)
 <br/>
