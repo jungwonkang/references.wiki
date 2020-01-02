@@ -12,6 +12,8 @@
 
 * Visual SLAM algorithms: a survey from 2010 to 2016 (2017)
 
+* A Benchmark for the Evaluation of RGB-D SLAM Systems
+
 * [SLAM Toolbox for MATLAB](https://www.iri.upc.edu/people/jsola/JoanSola/eng/toolbox.html)
   - https://github.com/joansola/slamtb
   - [Course on SLAM (Joan Sola)](https://www.iri.upc.edu/people/jsola/JoanSola/objectes/toolbox/courseSLAM.pdf)
