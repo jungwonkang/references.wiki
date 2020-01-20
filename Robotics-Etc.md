@@ -10,6 +10,8 @@
 * [Mapping on demand: local perception and 3D navigation (Univ of Bonn)](https://www.ais.uni-bonn.de/MoD/)
 
 * [Unmanned aerial vehicles: a survey on civil applications and key research challenges](https://arxiv.org/pdf/1805.00881.pdf)
+
+* [What can robotics research learn from computer vision research?](https://arxiv.org/pdf/2001.02366.pdf)
 <br/>
 
 
